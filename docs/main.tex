@@ -34,6 +34,7 @@
 \usepackage{booktabs}
 \usepackage{caption}
 \usepackage{xurl}
+\usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
 
 % ---------- Títulos de sección estilo IEEE (I., A., 1)) ----------
@@ -147,6 +148,46 @@ el análisis.
 % final para que aparezcan en Referencias.
 
 % \subsection{Maintaining the Integrity of the Specifications}
+\begin{table}[htbp]
+  \centering
+  \caption{Características contractuales de las alternativas}
+  \label{tab:descripcion}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}
+                                   >{\raggedright\arraybackslash}X
+                                   >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Concepto & Autopista al Mar 1 & Autopista al Mar 2 \\
+    \midrule
+    Contrato APP & 014 de 2015 & 018 de 2015 \\
+    Concesionario & Desarrollo Vial al Mar S.A.S. & Autopistas Urabá S.A.S. \\
+    Corredor & Túnel de Occidente -- San Jerónimo -- Santa Fe de Antioquia
+      -- Cañasgordas; Bolombolo -- Santa Fe de Antioquia
+      & Cañasgordas -- Dabeiba -- Mutatá -- El Tigre -- Necoclí \\
+    Unidades funcionales & 4 & 6 \\
+    Longitud de referencia & $\approx$\,180~km & 254~km \\
+    Obra principal & Segundo tubo del Túnel de Occidente (4.599~m)
+      & Túnel de Fuemia (2,185~km) y variante Fuemia (15,5~km) \\
+    Peajes & Aburrá (San Cristóbal y Palmitas), en operación
+      & Ninguno en operación; se reciben Turbo--El Tigre y Turbo--Necoclí
+        y se instalan Fuemia y Mutatá \\
+    Plazos estimados & Preconstrucción 360 días; construcción 1800 días
+      & Preconstrucción 360 días; construcción 1800 días \\
+    Valor del contrato\textsuperscript{a} & \$2.244.728.602.746 & \$2.574.127.191.649 \\
+    VPIP\textsuperscript{a} & \$497.979.574.061 & \$463.912.896.921 \\
+    Aportes ANI\textsuperscript{a} & \$3.095.490.288.148 (21 aportes, 2018--2038)
+      & \$3.505.394.421.871 (17 aportes, 2019--2035) \\
+    Componente en USD de los Aportes ANI & 39~\% & 42~\% \\
+    TDI (real, efectiva mensual) & 0,5570~\% & 0,5630~\% \\
+    \bottomrule
+  \end{tabularx}
+
+  \smallskip
+  {\footnotesize\raggedright
+  \textsuperscript{a}Pesos constantes del Mes de Referencia (diciembre de 2012).
+  VPIP: valor presente del recaudo de peajes. TDI: tasa de descuento de los ingresos.
+  Fuente: partes especiales de los contratos \cite{ani2015contrato014}, \cite{ani2015contrato018}.\par}
+\end{table}
 
 % =====================================================================
 \section{Descripción de Proyectos Utilizados}
