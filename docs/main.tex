@@ -18,6 +18,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[spanish,es-noshorthands,es-tabla]{babel}
 \usepackage[autostyle=false,style=english]{csquotes}
+\usepackage{tabularx}
 
 % ---------- Fuente y página ----------
 % Formato del enunciado: Times New Roman 11, interlineado 1.15,
@@ -34,7 +35,6 @@
 \usepackage{booktabs}
 \usepackage{caption}
 \usepackage{xurl}
-\usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
 
 % ---------- Títulos de sección estilo IEEE (I., A., 1)) ----------
@@ -137,6 +137,7 @@ el análisis.
 % =====================================================================
 \section{Marco de Referencia}
 
+
 % TODO: los títulos de subsección de abajo son de la plantilla IEEE de
 % Word ("Selecting a Template (Heading 2)", "Maintaining the Integrity of
 % the Specifications"). Se dejan comentados; poner los títulos propios.
@@ -148,6 +149,14 @@ el análisis.
 % final para que aparezcan en Referencias.
 
 % \subsection{Maintaining the Integrity of the Specifications}
+
+% =====================================================================
+\section{Descripción de Proyectos Utilizados}
+
+% TODO (nota del grupo): Datos de cada contrato y cosas imprtantes de
+% los documentos de MAR1 y MAR2
+
+
 \begin{table}[htbp]
   \centering
   \caption{Características contractuales de las alternativas}
@@ -157,28 +166,25 @@ el análisis.
                                    >{\raggedright\arraybackslash}X
                                    >{\raggedright\arraybackslash}X@{}}
     \toprule
-    Concepto & Autopista al Mar 1 & Autopista al Mar 2 \\
+    Alternativa & Autopista al Mar 1 & Autopista al Mar 2 \\
     \midrule
-    Contrato APP & 014 de 2015 & 018 de 2015 \\
+    Contrato & 014 de 2015 & 018 de 2015 \\
     Concesionario & Desarrollo Vial al Mar S.A.S. & Autopistas Urabá S.A.S. \\
     Corredor & Túnel de Occidente -- San Jerónimo -- Santa Fe de Antioquia
       -- Cañasgordas; Bolombolo -- Santa Fe de Antioquia
       & Cañasgordas -- Dabeiba -- Mutatá -- El Tigre -- Necoclí \\
     Unidades funcionales & 4 & 6 \\
-    Longitud de referencia & $\approx$\,180~km & 254~km \\
+    Longitud & aprox. 180~km & 254~km \\
     Obra principal & Segundo tubo del Túnel de Occidente (4.599~m)
       & Túnel de Fuemia (2,185~km) y variante Fuemia (15,5~km) \\
-    Peajes & Aburrá (San Cristóbal y Palmitas), en operación
-      & Ninguno en operación; se reciben Turbo--El Tigre y Turbo--Necoclí
-        y se instalan Fuemia y Mutatá \\
     Plazos estimados & Preconstrucción 360 días; construcción 1800 días
       & Preconstrucción 360 días; construcción 1800 días \\
     Valor del contrato\textsuperscript{a} & \$2.244.728.602.746 & \$2.574.127.191.649 \\
     VPIP\textsuperscript{a} & \$497.979.574.061 & \$463.912.896.921 \\
     Aportes ANI\textsuperscript{a} & \$3.095.490.288.148 (21 aportes, 2018--2038)
       & \$3.505.394.421.871 (17 aportes, 2019--2035) \\
-    Componente en USD de los Aportes ANI & 39~\% & 42~\% \\
-    TDI (real, efectiva mensual) & 0,5570~\% & 0,5630~\% \\
+    Porcentaje de los ANI en Dólares & 39~\% & 42~\% \\
+    TDI efectiva mensual & 0,5570~\% & 0,5630~\% \\
     \bottomrule
   \end{tabularx}
 
@@ -188,12 +194,6 @@ el análisis.
   VPIP: valor presente del recaudo de peajes. TDI: tasa de descuento de los ingresos.
   Fuente: partes especiales de los contratos \cite{ani2015contrato014}, \cite{ani2015contrato018}.\par}
 \end{table}
-
-% =====================================================================
-\section{Descripción de Proyectos Utilizados}
-
-% TODO (nota del grupo): Datos de cada contrato y cosas imprtantes de
-% los documentos de MAR1 y MAR2
 
 % TODO: subsecciones de la plantilla IEEE ("Abbreviations and Acronyms",
 % "Units", "Equations"); se dejan comentadas.
