@@ -1,0 +1,29 @@
+% Ajustes de biblatex-ieee para el formato del Manual IEEE de la Javeriana Cali
+% (https://www.javerianacali.edu.co/sites/default/files/2025-08/Manual_IEEE.pdf):
+%   ... Bogotá, 2022. [En línea]. Disponible en: URL. [Accedido: 30-nov-2026].
+% En artículos de revista el manual pone la fecha de acceso antes del enlace:
+%   ... 2007. Accedido: nov. 30, 2026. [En línea]. Disponible en: URL
+\DefineBibliographyStrings{spanish}{%
+  number  = {no\adddot},
+  page    = {p\adddot},
+  pages   = {pp\adddot},
+  andothers = {et~al\adddot},
+}
+\newcommand*{\mesabrev}[1]{\ifcase\numexpr#1\relax\or ene\or feb\or mar\or abr\or may\or jun\or jul\or ago\or sep\or oct\or nov\or dic\fi}
+\DeclareFieldFormat{url}{\url{#1}}
+\renewbibmacro*{url+urldate}{%
+  \iffieldundef{url}{}{%
+    \ifentrytype{article}
+      {\iffieldundef{urlyear}{}{%
+         \setunit{\adddot\space}%
+         \printtext{Accedido\addcolon\space\mesabrev{\thefield{urlmonth}}\adddot\space
+           \number\thefield{urlday}\addcomma\space\thefield{urlyear}}}%
+       \setunit{\adddot\space}%
+       \printtext{[En línea]\adddot\space Disponible en\addcolon}%
+       \setunit{\space}\printfield{url}}
+      {\setunit{\adddot\space}%
+       \printtext{[En línea]\adddot\space Disponible en\addcolon}%
+       \setunit{\space}\printfield{url}%
+       \iffieldundef{urlyear}{}{%
+         \setunit{\adddot\space}%
+         \printtext{[Accedido\addcolon\space\ifnum\thefield{urlday}<10 0\fi\number\thefield{urlday}-\mesabrev{\thefield{urlmonth}}-\thefield{urlyear}]}}}}}
