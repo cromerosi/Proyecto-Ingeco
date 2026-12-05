@@ -1,0 +1,38 @@
+name: Compilar PDF
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compilar LaTeX (pdflatex + biber)
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: docs
+
+      - name: Guardar PDF como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: documento-pdf
+          path: docs/main.pdf
+
+      - name: Publicar PDF en la rama pdf
+        run: |
+          mkdir salida && cp docs/main.pdf salida/
+          cd salida
+          git init -b pdf
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add main.pdf
+          git commit -m "PDF de ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" pdf
