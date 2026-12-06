@@ -356,6 +356,7 @@ Estos cálculos comparten los siguientes supuestos:
 
 
 \begin{enumerate}
+
 \item \textbf{Base monetaria y tasa real.} Todos los flujos del diagnóstico están
 expresados en Miles de Millones (MM) de pesos colombianos (COP) constantes de diciembre de 2025,
 en los que se emplea el factor de indexación dic-2012 a dic-2025 $F_{2025}=1{,}95093$
@@ -375,6 +376,31 @@ de los totales indexados a dic-2025, los cuales se encuentran reportados en ANIs
 simetría entre alternativas. El gasto de capital (CAPEX) se distribuye anualmente dependiendo del
 incremento en el avance físico ejecutado del proyecto y el gasto operativo (OPEX) se distribuye de manera uniforme
 entre 2016 y 2040.
+
+\item \textbf{Avance no decreciente} Dado que se encontro un avance menor en el proyecto
+entre 2016 y 2017, se asume que la obra no puede retroceder en su avance. Se toma el incremento de 2017 como $0\%$.
+
+\item \textbf{Recaudo 2020-2025} El recaudo anual del peaje de aburrá se obtuvo por medio de la suma de los reportes
+mensuales de las distintas categorías, en millones de pesos corrientes y se llevó a pesos de 2025 con el factor de precios del año.
+
+\item \textbf{Recaudo 2026} Se usan los datos reales de enero a agosto. Para septiembre a diciembre se toma el promedio mensual de junio a agosto.
+Este criterio se aplica tanto a Mar 1 como a Mar 2.
+
+\item \textbf{Proyección 2027-2040} La base es 12 × el promedio mensual de junio a agosto de 2026, en pesos de 2025, y crece al g = $2\%$ real anual.
+
+\item \textbf{TDI de Mar 1} la Tasa de Descuentos de los Ingresos (TDI) La TDI es la Tasa de Descuento de los Ingresos
+se usa únicamente como parámetro contractual para calcular el VPIP. Tiene un valor de $0,5570\%$ mensual ($6,8926\%$ anual).
+
+\item \textbf{Recaudo 2016} El recaudo de julio a diciembre de 2016 se obtiene del VPIP generado a dic-2016, capitalizándolo con la TDI 3,75 años
+(mitad del periodo) y llevándolo a pesos corrientes con el factor de precios medio de 2016.
+
+\item \textbf{Validación del VPIP} Al aplicar el método a 2020–2021, años con datos reales, la diferencia con el VPIP reportado es de $2,7\%$.
+
+\item \textbf{Pago DR8} No se encontró evidencia de pago de DR8 en Mar 1, así que se toma como 0.
+
+\item \textbf{Sensibilidad} La TMAR se evalúa entre $0\%$ y $20\%$.
+
+\item \textbf{Recaudo 2017-2019} El VPIP del informe con corte a febrero de 2020 se toma como el recaudo acumulado hasta diciembre de 2019.
 
 
 \item\textbf{Crecimiento del recaudo de peajes}
@@ -405,8 +431,6 @@ mientras que el DR13 se considera exclusivamente dentro del análisis de riesgo.
   impuestos (no incluye servicio de deuda ni carga tributaria) y excluye
   conceptos sin cuantía pública verificable, como la compensación por el
   congelamiento tarifario de 2023.
-
-
 
 \item \textbf{Sensibilidad de la tasa.} Además de la TSD de 9~\%, se evalúan
 tasas entre 6~\% y 12~\% \cite{dnp2022res1092, piraquive2018harberger}.
