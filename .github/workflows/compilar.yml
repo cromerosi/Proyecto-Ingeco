@@ -36,3 +36,16 @@ jobs:
           git add main.pdf
           git commit -m "PDF de ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" pdf
+
+      - name: Crear release con el PDF
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="build-${GITHUB_RUN_NUMBER}"
+          FECHA=$(date -u +'%Y-%m-%d %H:%M UTC')
+          gh release create "$TAG" docs/main.pdf \
+            --repo "${{ github.repository }}" \
+            --target "${GITHUB_SHA}" \
+            --title "PDF ${FECHA} (${GITHUB_SHA::7})" \
+            --notes "Compilado automáticamente desde el commit ${GITHUB_SHA}: $(git log -1 --pretty=%s)" \
+            --latest

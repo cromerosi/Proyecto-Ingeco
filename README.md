@@ -1,5 +1,7 @@
 # Proyecto-Ingeco
 
+📄 **[Descargar la última versión del PDF](https://github.com/cromerosi/Proyecto-Ingeco/releases/latest/download/main.pdf)**
 
-El link 'https://github.com/cromerosi/Proyecto-Ingeco/blob/pdf/main.pdf' siempre apunta a la última versión. 
-Se compila con el workflow compilar.yml para poder ver siempre el .tex del main y las referencias compilados.
+Cada push a `main` compila `docs/main.tex` con el workflow `compilar.yml` y publica una nueva [release](https://github.com/cromerosi/Proyecto-Ingeco/releases) con el PDF adjunto. El enlace de arriba siempre apunta a la release más reciente.
+
+Las versiones anteriores quedan disponibles en la [lista de releases](https://github.com/cromerosi/Proyecto-Ingeco/releases).
