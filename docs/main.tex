@@ -243,39 +243,54 @@ el análisis.
 
 
 \subsection{Supuestos}
+
+Se busca evitar conteos duplicados de transacciones en peajes y aportes públicos,
+el diagnóstivo toma 3 perspectivas diferentes:
+1) Financiera del proyecto APP ($F$).
+2) Fiscal del estado ($G$).
+3) Social parcial ($S$).
+
+Estos cálculos comparten los siguientes supuestos:
+
 \begin{enumerate}
-  \item \textbf{Pesos constantes.} Los flujos de efectivo se ponen en pesos constantes desde diciembre 2025. Estos se convierten se convierten con el factor de indexación ANI F(2025) = 1,95093, validado con el IPC del DANE.
-  Este se toma como mes de referencia en los contratos.
-  \cite{ani2015contrato014}, \cite{ani2015contrato018}. Como la TSD de 9~\%
-  es una tasa real \cite{dnp2022res1092}, se aplica a estos flujos sin
-  ajuste por inflación.
 
-  \item \textbf{Vida indefinida.} Se toma un horizonte común de 25 años o hasta 2040 para ambas alternativas, con t=0 en 2015 y flujos al inicio de cada año. Esto implica que no se supone repetibilidad ni valor residual, así que al vencer el proyecto vuelve a la nación.
+\begin{enumerate}
+\item \textbf{Base monetaria y tasa real.} Todos los flujos del diagnóstico están
+expresados en Miles de Millones (MM) de pesos colombianos (COP) constantes de diciembre de 2025,
+en los que se emplea el factor de indexación dic-2012 a dic-2025 $F_{2025}=1{,}95093$
+el cuál se encuentra validado frente al IPC del DANE. Al trabajar en términos reales, se aplica
+directamente la TSD del 9~\% real \cite{dnp2022res1092} sin ajuste por inflación.
 
-  \item \textbf{Mismo desgaste por kilómetro.} Se supone que ambas vías se
-  desgastan igual por kilómetro, proporcional a sus longitudes.
 
-  \item \textbf{Mantenimiento durante la concesión.} Mientras dura la
-  concesión, el mantenimiento es obligación del
-  concesionario \cite{ani2015at2mar1} y se remunera con los Aportes ANI y
-  los peajes.
+\item \textbf{Horizonte común y momento de los flujos.} Como periodo de estudio se toma
+un lapso común de 25 años (2015--2040, empezanco con $t=0$ en 2015 y los flujos son al final de cada año),
+este lapso corresponde al plazo mínimo de la etapa de operación y mantenimiento \cite{ani2015contrato014general, ani2015contrato018general}.
+En este diagnóstico no se toma como supuesto la repetibilidad ni el valor residual en la perspectiva $F$, pues al vencer la concesión la
+infraestructura retorna a la Nación.
 
-  \item \textbf{Reversión.} La etapa de operación y mantenimiento termina, a
-  más tardar, al cumplirse el año 29 contado desde la Fecha de Inicio de los contratos
-  \cite{ani2015contrato014general}, \cite{ani2015contrato018general} (Como las actas de
-  inicio se firmaron el 28 de octubre de 2015 (Mar 1) \cite{elcolombiano2015mar1}
-  y el 1 de abril de 2016 (Mar 2) \cite{ani2016actainiciomar2}, la reversión
-  se ubica en octubre de 2044 y abril de 2045, respectivamente).
 
-  \item \textbf{Mantenimientos después de reversión} Después del plazo estipulado
-  se supone que es un costo asumido por el Estado los mantenimientos posteriores, que
-  se estima con el
-  valor que el contrato de Mar 2 fija para operar y mantener la ruta el Tigre-Necoclí, de 109Km: 
-  \$1.543.000.000 mensuales en pesos del Mes de
-  Referencia \cite{ani2015contrato018}. Se toma ese número y se pasa a anual (*12) entre los kM de la autopista
-  (/109). Este costo se aplica a la longitud de cada
-  alternativa como una serie anual perpetua, nos da \$169.871.559 por kilómetro al año. (De acuerdo con el supuesto
-  1, este precio no se toma con un ajuste a inflación posterior).
+\item \textbf{Costos de inversión y operación (CAPEX y OPEX).} Se realizan los análisis a partir
+de los totales indexados a dic-2025, los cuales se encuentran reportados en ANIscopio para garantizar
+simetría entre alternativas. El gasto de capital (CAPEX) se distribuye anualmente dependiendo del
+incremento en el avance físico ejecutado del proyecto y el gasto operativo (OPEX) se distribuye de manera uniforme
+entre 2016 y 2040.
+
+
+\item \textbf{Ingresos y transferencias públicas.}
+
+Los aportes públicos estatales y de recaudo por concepto de peajes son la base para
+la estimación de los ingresos de cada proyecto. Los aportes de la Agencia Nacional de Infraestructura (ANI)
+se reparten en correspondencia con los cronogramas establecidos en los contratos de concesión \cite{ani2015contrato014, ani2015contrato018},
+siendo registrados al final del año correspondiente. A través de ANIscopio se recolectaron los datos historicos
+de recaudo y los informes de interventoría. Para Mar-1,a partir del Valor Presente del Ingreso por Peaje se reconstruyen
+los valores que corresponden al periodo 2016--2019. Desde 2027, el recaudo se proyecta considerando una tasa de crecimiento real
+del tránsito del $2~\%$ anual. Para el caso de Mar-2, se incluyen las compensaciones por menor recaudo y el DR8 ejecutado,
+mientras que el DR13 se considera exclusivamente dentro del análisis de riesgo.
+
+\item \textbf{Exclusiones.} La evaluación en $F$ es antes de financiación e
+  impuestos (no incluye servicio de deuda ni carga tributaria) y excluye
+  conceptos sin cuantía pública verificable, como la compensación por el
+  congelamiento tarifario de 2023.
 \end{enumerate}
 
 % =====================================================================
