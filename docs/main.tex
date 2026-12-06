@@ -442,7 +442,29 @@ El DR8 (\$221.625.032.064 corrientes) se registra en 2024 (UF2--UF6) y 2025
 Cada rubro del flujo se asocia a un ámbito PESTEL y se multiplica por su peso,
 que por defecto es 1.
 
+\item \textbf{Construcción de los flujos por perspectiva.} En la perspectiva
+del proyecto APP ($F$) el flujo neto anual es
+\begin{equation}
+  CF^{F}_t = P_t + A_t + C_t + DR_t - K_t - O_t ,
+\end{equation}
+donde $P_t$ es el recaudo de peajes, $A_t$ los aportes ANI, $C_t$ las
+compensaciones por menor recaudo, $DR_t$ la Diferencia de Recaudo pagada
+(DR8), $K_t$ el CAPEX y $O_t$ el OPEX. Esta perspectiva refleja el esquema de
+retribución de las APP 4G, en el que el concesionario se remunera con peajes y
+aportes públicos \cite{conpes3760, ani2015contrato018general}, y se usa para
+calcular VP, VA, TIR y B/C.
 
+En la perspectiva fiscal ($EF$), el costo para el Estado es
+\begin{equation}
+  CF^{EF}_t = -\left(A_t + C_t + DR_t\right),
+\end{equation}
+o sea los recursos que salen del presupuesto público. Como todos sus
+flujos son egresos, en $EF$ no se definen TIR ni B/C: las alternativas se
+comparan por el VP y el VA del costo fiscal.
+Los peajes son una transferencia de los usuarios al concesionario, y los
+aportes, compensaciones y DR8 son transferencias del Estado al concesionario.
+Para evitar doble conteo, una transferencia no se suma como beneficio y como
+costo en una misma perspectiva en los cálculos de Datos_Mar_2. \cite{blank2012ingenieria}.
 % =====================================================================
 \section{Resultados}
 
