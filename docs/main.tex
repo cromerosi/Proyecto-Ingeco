@@ -137,6 +137,98 @@ el análisis.
 % =====================================================================
 \section{Marco de Referencia}
 
+\section{Marco de Referencia}
+
+\subsection{Tasa Mínima Atractiva de Retorno (TMAR)}
+
+
+La Tasa social de Descuento opera con la TMAR establecida por el estado, hecho clave
+en la evaliación de proyectos públicos ya que refleja el costo de oportunidad social del
+capital que fue asignado a la infraestructura \cite{campos2016tasa}. El Departamento Nacional
+de Planeación (DNP) estableció una Tasa Social de Descuento (TSD) de 9~\% efectiva anual para proyectos
+de inversión pública, exceptuando iniciativas ambientales, que emplean tasas decrecientes según el horizonte (Resolución 1092 de 2022)
+\cite{campos2016tasa}.Esta cifra reemplaza el 12~\% usado históricamente en Colombia desde finales de los sesenta \cite{rodriguez2007reestimacion}
+y su fundamento se da en la actualiaación de la metodología de Harberger con Cuentas Nacionales de 2015 \cite{piraquive2018harberger}.
+Esta metodología estima la productividad marginal del capital como razón entre el ingreso que se atribuye al capital y al cúmulo
+de capital en pesos constantes.La TSD se aplica de manera directa a los flujos en pesos constantes debido a que es una tasa real, garantizando
+la consistencia entre la tasa de descuento y los valores monetarios. Como los contratos de Mar~1 y Mar~2 se adjudicaron en 2015 bajo la tasa del
+12~\% y fijan tasas de descuento de ingresos (TDI) cercanas al 6{,}9~\% \cite{ani2015contrato014, ani2015contrato018}, la sensibilidad se evalúa entre
+0~\% y 20~\%.
+
+
+Con el fin de evitar confusiones conceptuales, se considera conveniente discernir
+la TMAR social de las tasas contractuales. La TDI establecida por los contratos de 
+conseción tiene un valor real mensual de  $0{,}5570~\%$ para Mar-1 y de $0{,}5630~\%$
+para Mar-2 \cite{ani2015contrato014, ani2015contrato018}, equivalentes en términos efectivos
+anuales a:
+\begin{equation}
+  \mathrm{TDI}_{\mathrm{EA}} = (1 + \mathrm{TDI}_m)^{12} - 1,
+  \label{eq:tdi}
+\end{equation}
+
+lo que produce $6{,}8926~\%$ e.a.\ para Mar~1 y $6{,}9692~\%$ e.a.\ para
+Mar~2. Para liquidar el Valor Presente de los Aportes de ANI (VPAA) y el Valor
+Presente de los Ingresos por Peajes (VPIP) se emplean estas tasas, aunque no representan
+el costo de oportunidad del presupuesto público. Dado esto, la relación entre la tasa real 
+($i_r$) y nominal  ($i_n$) ante una inflación $\pi$ se rige por la relación de Fisher:
+\begin{equation}
+  1 + i_n = (1 + i_r)(1 + \pi).
+  \label{eq:fisher}
+\end{equation}
+Como se expresan todos los flujos en pesos constantes de diciembre de 2025, el descuento
+es realizado esrictamente con $i_r = 9~\%$ real y no se incorporan primas de riesgo
+arbitrarias en la tasa; el riesgo se analiza de forma separada mediante sensibilidad y escenarios.
+
+\subsection{Métodos de Evaluación Económica}
+
+Los indicadores de evaluación se definen dado un flujo de efectivo neto anual $CF_t$
+en el periodo $t \in \{0, 1, \dots, n\}$ teniendo un horizonte en común $n=25$ y una tasa de descuento
+$i$, a partir del siguiente modelado:
+
+\subsubsection{Valor Presente (VP) y Valor Futuro (VF)}
+Trasladan toda la serie de flujos a $t=0$ (2015) o a $t=n$ (2040):
+\begin{equation}
+  \mathrm{VP}(i) = \sum_{t=0}^{n} \frac{CF_t}{(1+i)^t}, \qquad
+  \mathrm{VF}(i) = \mathrm{VP}(i)\,(1+i)^n.
+  \label{eq:vp_vf}
+\end{equation}
+
+Un proyecto se determina financieramente viable si $\mathrm{VP}(i) \ge 0$;
+entre alternativas mutuamente excluyentes con igual horizonte, se prefiere la
+de mayor VP.
+
+\subsubsection{Valor Anual Equivalente (VA)}
+Usando el factor de recuperación de capital $(A/P, i, n)$ se convierte el VP en una
+serie uniforme anual equivalente durante los $n$ años:
+\begin{equation}
+  \mathrm{VA}(i) = \mathrm{VP}(i)\,\frac{i(1+i)^n}{(1+i)^n - 1}.
+  \label{eq:va}
+\end{equation}
+Cuando $i \to 0$, el factor tiende al límite $1/n$. Al emplear un horizonte
+común sin supuesto de repetibilidad, el VA preserva exactamente el mismo orden
+de preferencia que el VP.
+
+\subsubsection{Tasa Interna de Retorno (TIR), múltiples TIR y TIRM}
+La TIR corresponde a la tasa $i^*$ que anula el valor presente:
+\begin{equation}
+  \sum_{t=0}^{n} CF_t \left(\frac{1}{1+i^*}\right)^t = 0.
+  \label{eq:tir}
+\end{equation}
+
+%Falta una parte aquí
+
+% TODO: los títulos de subsección de abajo son de la plantilla IEEE de
+% Word ("Selecting a Template (Heading 2)", "Maintaining the Integrity of
+% the Specifications"). Se dejan comentados; poner los títulos propios.
+% \subsection{Selecting a Template (Heading 2)}
+% TODO (nota del grupo): 200 palabras, TMAR 9%, métodos VP, VA, TIR, B/C
+% TODO: aquí deberían citarse las referencias sobre la TSD que hoy no
+% se citan en el texto (Piraquive et al. 2018, DNP Doc. 490, Rodríguez
+% 2007, Campos et al. 2016). Mientras tanto se incluyen con \nocite al
+% final para que aparezcan en Referencias.
+
+% \subsection{Maintaining the Integrity of the Specifications}
+
 
 % TODO: los títulos de subsección de abajo son de la plantilla IEEE de
 % Word ("Selecting a Template (Heading 2)", "Maintaining the Integrity of
