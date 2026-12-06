@@ -137,8 +137,6 @@ el análisis.
 % =====================================================================
 \section{Marco de Referencia}
 
-\section{Marco de Referencia}
-
 \subsection{Tasa Mínima Atractiva de Retorno (TMAR)}
 
 
@@ -215,32 +213,37 @@ La TIR corresponde a la tasa $i^*$ que anula el valor presente:
   \label{eq:tir}
 \end{equation}
 
-%Falta una parte aquí
+Mediante el cambio de variable $x = (1+i^*)^{-1}$, (\ref{eq:tir}) se convierte
+en un polinomio de grado $n=25$ en $x$. Por la regla de signos de Descartes, el
+número de raíces reales positivas en $x$ (es decir, $i^* > -100~\%$) es a lo
+sumo igual al número de cambios de signo en la serie $CF_t$. Complementariamente,
+el criterio suficiente de Norstrom establece que si la serie acumulada
+$S_k = \sum_{t=0}^{k} CF_t$ cambia de signo exactamente una vez y $S_n \neq 0$,
+existe una única TIR no negativa. Cuando existen múltiples cambios de signo o
+para eliminar el supuesto implícito de reinversión a la propia TIR, se calcula
+la TIR Modificada (TIRM) financiando los flujos negativos y reinvirtiendo los
+positivos a la TMAR:
+\begin{equation}
+  \mathrm{TIRM} = \left(
+    \frac{\mathrm{VF}(\text{flujos positivos}, i)}{\mathrm{VP}(\text{flujos negativos}, i)}
+  \right)^{1/n} - 1.
+  \label{eq:tirm}
+\end{equation}
+Para alternativas mutuamente excluyentes, la TIR individual no es criterio
+suficiente de selección por problemas de escala; se requiere evaluar el VP
+incremental o la tasa de Fisher (tasa donde $\mathrm{VP}_A = \mathrm{VP}_B$).
 
-% TODO: los títulos de subsección de abajo son de la plantilla IEEE de
-% Word ("Selecting a Template (Heading 2)", "Maintaining the Integrity of
-% the Specifications"). Se dejan comentados; poner los títulos propios.
-% \subsection{Selecting a Template (Heading 2)}
-% TODO (nota del grupo): 200 palabras, TMAR 9%, métodos VP, VA, TIR, B/C
-% TODO: aquí deberían citarse las referencias sobre la TSD que hoy no
-% se citan en el texto (Piraquive et al. 2018, DNP Doc. 490, Rodríguez
-% 2007, Campos et al. 2016). Mientras tanto se incluyen con \nocite al
-% final para que aparezcan en Referencias.
-
-% \subsection{Maintaining the Integrity of the Specifications}
-
-
-% TODO: los títulos de subsección de abajo son de la plantilla IEEE de
-% Word ("Selecting a Template (Heading 2)", "Maintaining the Integrity of
-% the Specifications"). Se dejan comentados; poner los títulos propios.
-% \subsection{Selecting a Template (Heading 2)}
-% TODO (nota del grupo): 200 palabras, TMAR 9%, métodos VP, VA, TIR, B/C
-% TODO: aquí deberían citarse las referencias sobre la TSD que hoy no
-% se citan en el texto (Piraquive et al. 2018, DNP Doc. 490, Rodríguez
-% 2007, Campos et al. 2016). Mientras tanto se incluyen con \nocite al
-% final para que aparezcan en Referencias.
-
-% \subsection{Maintaining the Integrity of the Specifications}
+\subsubsection{Relación Beneficio/Costo (B/C)}
+Compara el valor presente de ingresos o beneficios con el de costos, en su
+versión convencional y modificada:
+\begin{equation}
+  \mathrm{B/C} = \frac{\mathrm{VP}(B)}{\mathrm{VP}(C)}, \qquad
+  \mathrm{B/C}_{\mathrm{mod}} = \frac{\mathrm{VP}(B) - \mathrm{VP}(\mathrm{OPEX})}{\mathrm{VP}(\mathrm{CAPEX})}.
+  \label{eq:bc}
+\end{equation}
+En proyectos mutuamente excluyentes, las alternativas se ordenan por costo en
+VP y se selecciona la más costosa únicamente si la razón incremental cumple
+$\Delta B / \Delta C \ge 1$.
 
 % =====================================================================
 \section{Descripción de Proyectos Utilizados}
