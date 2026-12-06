@@ -41,11 +41,16 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="build-${GITHUB_RUN_NUMBER}"
-          FECHA=$(date -u +'%Y-%m-%d %H:%M UTC')
-          gh release create "$TAG" docs/main.pdf \
-            --repo "${{ github.repository }}" \
+          REPO="${{ github.repository }}"
+          # Siguiente número de versión: el mayor V<n> existente + 1 (empieza en V1)
+          ULTIMO=$(gh release list --repo "$REPO" --limit 1000 --json tagName --jq '.[].tagName' \
+            | sed -n 's/^V\([0-9]\+\)$/\1/p' | sort -n | tail -1)
+          N=$(( ${ULTIMO:-0} + 1 ))
+          NOMBRE="Proyecto-Ingeco-V${N}"
+          cp docs/main.pdf "${NOMBRE}.pdf"
+          gh release create "V${N}" "${NOMBRE}.pdf" \
+            --repo "$REPO" \
             --target "${GITHUB_SHA}" \
-            --title "PDF ${FECHA} (${GITHUB_SHA::7})" \
+            --title "${NOMBRE}" \
             --notes "Compilado automáticamente desde el commit ${GITHUB_SHA}: $(git log -1 --pretty=%s)" \
             --latest
