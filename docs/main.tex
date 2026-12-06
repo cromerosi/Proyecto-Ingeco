@@ -242,7 +242,7 @@ Sumar en un  mismo flujo las transferencias y beneficios cuenta dos veces el mis
 %
 % Figura (el pie va ABAJO; citar como "Fig.~\ref{fig:vp}"):
 % \begin{figure}[htbp]
-%   \centering
+%   \centering  
 %   \includegraphics[width=0.8\linewidth]{figuras/vp_vs_i.pdf}
 %   \caption{VP en función de la tasa de interés.}
 %   \label{fig:vp}
@@ -282,8 +282,21 @@ incremento en el avance físico ejecutado del proyecto y el gasto operativo (OPE
 entre 2016 y 2040.
 
 
-\item \textbf{Ingresos y transferencias públicas.}
+\item\textbf{Crecimiento del recaudo de peajes}
+El recaudo de Mar 2 se proyecta a partir de 2027 con una tasa de crecimiento
+constante $g$. Como las tarifas de peaje se actualizan con el IPC, y el 
+ingreso neto de peajes PIP depende del tráfico, se toma como supuesto a partir de esas dos
+cifras que el tráfico crecerá en corcondancia con la economía,
+por lo que se toma $g$ como un aproximado del crecimiento del PIB nacional.
 
+Para 2026, se proyectó 2,6~\% para \cite{banrep2026ipm}; por lo que tomamos
+un $g = 2\%$ real anual con una sensibilidad de $0.4\%$ para ser "pesimistas".
+Como el recaudo de peajes de Mar 2 se suspendió, no se puede estimar exactamente la
+validez de este g. Al reactivarse los recaudos en 2026, se contó con el funcionamiento de los 5 peajes
+desde julio hasta septiembre, y este promedio es la proyección para el resto de periodos.
+La sensibilidad de g se evalúa en 0 y hasta 4 para ver su efecto en VP y TIR de Mar 2.
+
+\item \textbf{Ingresos y transferencias públicas.}
 Los aportes públicos estatales y de recaudo por concepto de peajes son la base para
 la estimación de los ingresos de cada proyecto. Los aportes de la Agencia Nacional de Infraestructura (ANI)
 se reparten en correspondencia con los cronogramas establecidos en los contratos de concesión \cite{ani2015contrato014, ani2015contrato018},
@@ -298,6 +311,45 @@ mientras que el DR13 se considera exclusivamente dentro del análisis de riesgo.
   conceptos sin cuantía pública verificable, como la compensación por el
   congelamiento tarifario de 2023.
 \end{enumerate}
+
+
+
+
+\item \textbf{Sensibilidad de la tasa.} Además de la TSD de 9~\%, se evalúan
+tasas entre 6~\% y 12~\% \cite{dnp2022res1092, piraquive2018harberger}.
+
+\item \textbf{Índices de precios.} Los contratos están expresados en pesos del
+Mes de Referencia (diciembre de 2012) \cite{ani2015contrato018}. El factor
+$F_y = \text{IPC}_{\text{dic},y}/\text{IPC}_{\text{dic},2012}$ se calcula con la
+serie del DANE (IPC dic-2012 $=78{,}05$) \cite{dane2026ipc}. Para 2026 se supone
+una inflación de 6,3~\% \cite{banrep2026ipm}. Los valores en pesos corrientes de
+un año $y$ (recaudo, compensaciones, DR8) se llevan a pesos de diciembre de 2025
+con $F_{2025}/\bar{F}_y$, donde $\bar{F}_y=\sqrt{F_{y-1}F_y}$ representa el
+nivel medio de precios del año. Los aportes ANI, al estar en pesos de 2012, se
+multiplican directamente por $F_{2025}$. Como validación, el valor del contrato
+indexado reportado por la ANI dividido entre el valor base
+(\$2.574.127.191.649) reproduce $F_{2025}$ \cite{ani2026aniscopioMar2}.
+
+\item \textbf{Tasa de descuento contractual (TDI).} La TDI de 0,5630~\% e.m.
+(6,97~\% E.A.) \cite{ani2015contrato018} solo se usa para los cálculos
+contractuales del VPIP; los indicadores se descuentan con la TSD.
+
+\item \textbf{Cierre de obra y recaudo de 2026.} Con un avance ejecutado de
+99,66~\% a noviembre de 2026 \cite{ani2026aniscopioMar2}, el 0,34~\% restante
+del CAPEX se asigna a 2027. El recaudo de octubre a diciembre de 2026 se estima
+con el promedio mensual de julio a septiembre de 2026 \cite{ani2026visoroetr}.
+
+\item \textbf{Compensaciones y DR8 (Mar~2).} Las compensaciones por menor
+recaudo se registran en el año de pago, según la matriz de pagos de la
+interventoría (\$202.614.757.747 corrientes a junio de 2026)
+\cite{peb2026informeJul}. % TODO: decidir el tratamiento de los $23.423 millones materializados no pagados.
+El DR8 (\$221.625.032.064 corrientes) se registra en 2024 (UF2--UF6) y 2025
+(UF1) \cite{peb2025informeDic, ani2024actadr8}.
+
+\item \textbf{Ponderación PESTEL.} % TODO: completar con la metodología de la Persona C.
+Cada rubro del flujo se asocia a un ámbito PESTEL y se multiplica por su peso,
+que por defecto es 1.
+
 
 % =====================================================================
 \section{Resultados}
