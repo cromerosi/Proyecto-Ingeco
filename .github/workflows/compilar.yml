@@ -28,12 +28,12 @@ jobs:
 
       - name: Publicar PDF en la rama pdf
         run: |
-          mkdir salida && cp docs/main.pdf salida/
+          mkdir salida && cp docs/main.pdf salida/Proyecto-Ingeco.pdf
           cd salida
           git init -b pdf
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add main.pdf
+          git add Proyecto-Ingeco.pdf
           git commit -m "PDF de ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" pdf
 

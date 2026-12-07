@@ -10,7 +10,7 @@ Universidad Nacional de Colombia, sede Bogotá
 [![Compilar PDF](https://github.com/cromerosi/Proyecto-Ingeco/actions/workflows/compilar.yml/badge.svg?branch=main)](https://github.com/cromerosi/Proyecto-Ingeco/actions/workflows/compilar.yml)
 [![Última versión](https://img.shields.io/github/v/release/cromerosi/Proyecto-Ingeco?label=versi%C3%B3n&color=1f4e79)](https://github.com/cromerosi/Proyecto-Ingeco/releases/latest)
 
-### [Descargar el PDF más reciente](https://github.com/cromerosi/Proyecto-Ingeco/releases/latest)
+### [Descargar el PDF más reciente](https://github.com/cromerosi/Proyecto-Ingeco/raw/pdf/Proyecto-Ingeco.pdf)
 
 </div>
 
