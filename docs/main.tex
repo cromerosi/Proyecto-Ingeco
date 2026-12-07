@@ -307,50 +307,72 @@ $\Delta B / \Delta C \ge 1$.
 
 % TODO (nota del grupo): Cómo se construyeron los flujos, los supuestos,
 % mención del anexo de google sheets
-La evaluacion compara las dos concesiones como alternatevas mutuamente excluyentes, bajo la premisa que solo hay recursos públicos para una de ellas. los calculos fueron realizados en una hoja de calculo de Google sheets. Se construyeron los flujos de efectivo a partir de los contratos de concesión y se descontaron con una TMAR de 9~\% efectiva anual real, la Tasa Social de Descuento adoptada por el DNP. Se calcularon valor presente, valor anual, tasa interna de retorno y relación beneficio/costo, y se analizó la posibilidad de múltiples TIR. La sensibilidad entre 6~\% y 12~\% y el análisis de riesgo muestran [resultado]. 
-
+La evaluación compara las dos concesiones como alternativas mutuamente
+excluyentes, bajo la premisa de que solo hay recursos públicos para una de
+ellas. Los flujos de efectivo se construyeron con los contratos de concesión,
+ANIscopio y los informes de interventoría, y se descontaron con la TMAR de
+9~\% efectiva anual real \cite{dnp2022res1092}. Los cálculos están en una hoja
+de Google Sheets (Anexo~A): cada proyecto tiene una hoja de datos
+(\texttt{Datos\_Mar\_1} y \texttt{Datos\_Mar\_2}) y una de flujos
+(\texttt{Flujos\_Mar\_1} y \texttt{Flujos\_Mar\_2}), y los indicadores se
+reúnen en \texttt{Indicadores\_Resumen}. Todas las fórmulas toman la TMAR de
+una sola celda, de modo que la sensibilidad se obtiene cambiando ese valor. En
+este documento solo se presentan los resultados; el detalle de cada cálculo
+está en la hoja.
 % TODO: completar [resultado]
 
-\subsection{Pesrpectivas de evaluación} 
+\subsection{Perspectivas de evaluación} 
 
-Un mismo contrato APP puede producir flujos diferentes según quien lo evalúe, los peajes son un pago de los usuarios a la concesionaria, los aportes de la ANI y las compensaciones son un pago del estado al consecionario, el CAPEX y el OPEX son el consumo real de recursos de l a economía.
-Sumar en un  mismo flujo las transferencias y beneficios cuenta dos veces el mismo valor \cite{blank2012ingenieria}.
-% TODO: el .docx tenía aquí varios párrafos de instrucciones de la
-% plantilla IEEE ("Component heads identify...", "Text heads organize...",
-% "Figures and Tables", "Positioning Figures and Tables", "Table Type
-% Styles", "Figure Labels"). No son texto del grupo y no se copiaron.
-% Plantillas LaTeX equivalentes:
-%
-% Tabla (el título va ARRIBA de la tabla):
-% \begin{table}[htbp]
-%   \centering
-%   \caption{Título de la tabla}
-%   \label{tab:ejemplo}
-%   \begin{tabular}{lrr}
-%     \toprule
-%     Concepto & Mar 1 & Mar 2 \\
-%     \midrule
-%     VP (COP)  & --- & --- \\
-%     \bottomrule
-%   \end{tabular}
-% \end{table}
-%
-% Figura (el pie va ABAJO; citar como "Fig.~\ref{fig:vp}"):
-% \begin{figure}[htbp]
-%   \centering  
-%   \includegraphics[width=0.8\linewidth]{figuras/vp_vs_i.pdf}
-%   \caption{VP en función de la tasa de interés.}
-%   \label{fig:vp}
-% \end{figure}
 
+\begin{itemize}
+\item \textbf{Proyecto APP ($F$).} Ingresos del concesionario (peajes,
+  aportes, compensaciones y DR8) menos CAPEX y OPEX. Con ella se calculan el
+  VP, el VA, la TIR y la relación B/C, y se verifica si cada concesión es
+  viable por sí misma.
+\item \textbf{Egreso fiscal del Estado ($EF$).} Solo los pagos de la Nación
+  (aportes, compensaciones y DR8). Mide el uso del recurso escaso, el
+  presupuesto público; como todos sus flujos son egresos, no tiene TIR ni B/C.
+\end{itemize}
+
+Un mismo pago, como un aporte de la ANI, es ingreso en $F$ y costo en $EF$.
+La construcción de cada flujo se detalla en los supuestos.
+
+\subsection{Criterios de decisión}
+
+Cada concesión es viable si, en la perspectiva $F$, su VP y su VA a la TMAR
+son mayores o iguales a cero (ecuaciones \eqref{eq:vp_vf} y \eqref{eq:va}).
+Para elegir entre las dos se usa el VP del egreso fiscal ($EF$): el enunciado
+pregunta cuál financiar si solo hay recursos para una, y $EF$ mide cuánto le
+cuesta cada una al Estado. Las alternativas se comparan por VP o VA y no por
+la TIR más alta, porque la TIR no considera la escala de la inversión
+\cite{blank2012ingenieria}; cuando hace falta, se calcula la TIR del flujo
+incremental. Además, la TIR de $F$ se interpreta con cuidado: es alta en
+parte porque el Estado financia el proyecto con aportes, compensaciones y DR8.
+
+
+\subsection{Análisis de riesgo y PESTEL}
+
+El riesgo se analiza en tres pasos: la asignación contractual según las
+matrices de riesgo \cite{ani2015matrices}; los riesgos que ya se
+materializaron, según los documentos de ejecución; y escenarios sobre los
+flujos $F$ y $EF$ para los riesgos que se pueden cuantificar: el crecimiento
+del recaudo, los sobrecostos, las compensaciones pendientes de pago y la
+diferencia de recaudo del año 13 (DR13) de Mar~2, que aún no se ha liquidado.
+El análisis PESTEL es cualitativo: describe el entorno político, económico,
+social, tecnológico, ambiental y legal de cada proyecto, sin ponderar ni
+modificar los flujos.
 
 \subsection{Supuestos}
 
 Se busca evitar conteos duplicados de transacciones en peajes y aportes públicos,
 el diagnóstivo toma 3 perspectivas diferentes:
-1) Financiera del proyecto APP ($F$).
-2) Fiscal del estado ($G$).
-3) Social parcial ($S$).
+
+\begin{enumerate}
+  \item Financiera del proyecto APP ($F$).
+  \item Fiscal del estado ($G$).
+  \item Social parcial ($S$).
+\end{enumerate}
+
 
 Estos cálculos comparten los siguientes supuestos:
 
@@ -547,11 +569,8 @@ costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012
 \end{table}
 
 Con el propósito de evaluar la solidez de la selección ante variaciones en la tasa de descuento, se realizó un análisis de sensibilidad del valor presente (VP) de ambas alternativas, considerando tasas entre 0~\% y 20~\% y manteniendo constantes los flujos de caja. Este intervalo comprende tanto la TSD vigente del 9~\% \cite{dnp2022res1092} como la tasa del 12~\% aplicable al momento de la adjudicación de los contratos \cite{rodriguez2007reestimacion}.
-
 Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar tres escenarios. Para tasas inferiores al 11{,}68~\%, correspondiente a la TIR de Mar 1, ambas alternativas presentan un VP positivo. Entre el 11{,}68~\% y el 14{,}99~\%, únicamente Mar 2 resulta económicamente viable, mientras que, para tasas superiores al 14{,}99~\%, ninguna de las alternativas presenta un VP positivo.
-
 Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
-
 Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}.
 
 \subsection{Análisis de Riesgo}
