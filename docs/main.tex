@@ -323,6 +323,13 @@ está en la hoja.
 
 \subsection{Perspectivas de evaluación} 
 
+Un mismo contrato APP produce flujos distintos según quién lo evalúe. Los
+peajes son un pago de los usuarios al concesionario; los aportes de la ANI,
+las compensaciones por menor recaudo y la diferencia de recaudo (DR8) son
+pagos del Estado al concesionario; el CAPEX y el OPEX son el consumo real de
+recursos de la economía. Sumar en un mismo flujo transferencias y beneficios
+cuenta dos veces el mismo valor \cite{blank2012ingenieria}. Por eso el
+análisis usa dos perspectivas que nunca se suman entre sí:
 
 \begin{itemize}
 \item \textbf{Proyecto APP ($F$).} Ingresos del concesionario (peajes,
@@ -523,7 +530,7 @@ costo en una misma perspectiva en los cálculos de la hoja \texttt{Datos\_Mar\_2
 % TODO (sin corregir): "pisibilidad" -> "posibilidad".
 \subsection{Flujos de Efectivo}
 \subsection{VP o VF y VA}
-\subsection{TIR y pisibilidad de múltiples TIR}
+\subsection{TIR y posibilidad de múltiples TIR}
 \subsection{B/C}
 \subsection{Gráficas VP vs i}
 
@@ -531,9 +538,53 @@ costo en una misma perspectiva en los cálculos de la hoja \texttt{Datos\_Mar\_2
 % TODO: las cuatro secciones siguientes tienen el mismo texto
 % provisional ("Análisis de sensiblidad y de riesgo"), copiado del .docx;
 % parece un marcador de posición. "sensiblidad" sin corregir.
-\section{Análisis de Sensibilidad}
 
-Análisis de sensiblidad y de riesgo
+\section{Análisis de Sensibilidad y de Riesgo}
+
+\subsection{Análisis de sensibilidad}
+
+% TODO (Persona A): sensibilidad a la TMAR entre 6 % y 12 % (tabla VP vs i).
+
+\subsection{Análisis de riesgo}
+\label{sec:riesgo}
+
+\subsubsection{Asignación contractual}
+Las matrices de riesgo de los procesos de contratación \cite{ani2015matrices}
+reparten los riesgos entre el concesionario y la Nación
+(Tabla~\ref{tab:asignacion}). Además, el contrato garantiza un ingreso mínimo:
+si en los años 8, 13 o 18 el valor presente del recaudo generado es menor que
+el VPIP pactado, la ANI paga la diferencia de recaudo (DR)
+\cite{ani2015contrato014general, ani2015contrato018general}. Esa garantía es
+un pasivo contingente de la Nación.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Asignación contractual de los principales riesgos}
+  \label{tab:asignacion}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+                                   >{\raggedright\arraybackslash}X
+                                   >{\raggedright\arraybackslash}p{2.4cm}@{}}
+    \toprule
+    Área & Riesgo & Asignación \\
+    \midrule
+    Comercial & Menor recaudo de peajes (garantía VPIP) & Público \\
+    Ambiental y social & Imposibilidad de ubicar o cobrar en casetas de peaje & Público \\
+    Fuerza mayor & Eventos eximentes, consulta previa, demoras de licencias & Público \\
+    Construcción & Mayores cantidades en túneles por riesgo geológico & Compartido \\
+    Predial & Demoras y sobrecostos de adquisición de predios & Compartido \\
+    Ambiental & Sobrecostos de compensaciones socioambientales & Compartido \\
+    Financiero & No obtención del cierre financiero & Privado \\
+    Cambiario & Variación del peso frente a otras monedas & Privado \\
+    \bottomrule
+  \end{tabularx}
+
+  \smallskip
+  {\footnotesize\raggedright Fuente: matrices de riesgo de las licitaciones
+  \cite{ani2015matrices}.\par}
+\end{table}
+% TODO: la matriz de Mar 1 no se verificó visualmente (la de Mar 2 sí).
+
 
 \section{Análisis Pestel}
 
