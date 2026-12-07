@@ -399,30 +399,47 @@ simetría entre alternativas. El gasto de capital (CAPEX) se distribuye anualmen
 incremento en el avance físico ejecutado del proyecto y el gasto operativo (OPEX) se distribuye de manera uniforme
 entre 2016 y 2040.
 
-\item \textbf{Avance no decreciente} Dado que se encontro un avance menor en el proyecto
-entre 2016 y 2017, se asume que la obra no puede retroceder en su avance. Se toma el incremento de 2017 como $0\%$.
+% TODO: faltan en referencias.bib las entradas de ANIscopio Mar 1 (proyecto 6),
+% los Informes Ejecutivos ANI de Mar 1 (06-03-2017 y 21-02-2020) y el Otrosí 11
+% al contrato 014; citarlas en los supuestos de Mar 1 de abajo cuando existan.
 
-\item \textbf{Recaudo 2020-2025} El recaudo anual del peaje de aburrá se obtuvo por medio de la suma de los reportes
-mensuales de las distintas categorías, en millones de pesos corrientes y se llevó a pesos de 2025 con el factor de precios del año.
+\item \textbf{Aportes ANI (Mar~1).} Se usa el perfil contractual de 21 aportes
+(2018--2038) en pesos de diciembre de 2012 \cite{ani2015contrato014}, ya que para
+Mar~1 no se dispone del detalle anual de los aportes efectivamente girados. En
+2039 y 2040 los aportes son nulos.
 
-\item \textbf{Recaudo 2026} Se usan los datos reales de enero a agosto. Para septiembre a diciembre se toma el promedio mensual de junio a agosto.
-Este criterio se aplica tanto a Mar 1 como a Mar 2.
+\item \textbf{Avance no decreciente (Mar~1).} Dado que se encontró un avance menor en el proyecto
+entre 2016 y 2017, se asume que la obra no puede retroceder en su avance. Se toma el incremento de 2017 como 0~\%.
 
-\item \textbf{Proyección 2027-2040} La base es 12 × el promedio mensual de junio a agosto de 2026, en pesos de 2025, y crece al g = $2\%$ real anual.
+\item \textbf{Recaudo 2020--2025 (Mar~1).} El recaudo anual del peaje Aburrá se obtuvo por medio de la suma de los reportes
+mensuales de las distintas categorías, en millones de pesos corrientes, y se llevó a pesos de 2025 con el factor de precios medio del año.
 
-\item \textbf{TDI de Mar 1} la Tasa de Descuentos de los Ingresos (TDI) La TDI es la Tasa de Descuento de los Ingresos
-se usa únicamente como parámetro contractual para calcular el VPIP. Tiene un valor de $0,5570\%$ mensual ($6,8926\%$ anual).
+\item \textbf{Recaudo 2026.} Se usan los datos reales disponibles y los meses faltantes se estiman con el
+promedio mensual de los tres últimos meses reportados: en Mar~1, enero a agosto reales y septiembre a diciembre
+con el promedio de junio a agosto; en Mar~2, el criterio equivalente con julio a septiembre.
 
-\item \textbf{Recaudo 2016} El recaudo de julio a diciembre de 2016 se obtiene del VPIP generado a dic-2016, capitalizándolo con la TDI 3,75 años
+\item \textbf{Proyección 2027--2040 (Mar~1).} La base es 12 veces el promedio mensual de junio a agosto de 2026, en pesos de 2025, y crece a una tasa $g = 2$~\% real anual.
+
+\item \textbf{TDI de Mar~1.} La Tasa de Descuento de los Ingresos (TDI) se usa únicamente como parámetro
+contractual para reconstruir el recaudo a partir del VPIP. Tiene un valor de 0{,}5570~\% mensual (6{,}8926~\% anual)
+\cite{ani2015contrato014}.
+
+\item \textbf{Recaudo 2016 (Mar~1).} El recaudo de julio a diciembre de 2016 se obtiene del VPIP generado a dic-2016, capitalizándolo con la TDI 3,75 años
 (mitad del periodo) y llevándolo a pesos corrientes con el factor de precios medio de 2016.
 
-\item \textbf{Validación del VPIP} Al aplicar el método a 2020–2021, años con datos reales, la diferencia con el VPIP reportado es de $2,7\%$.
+\item \textbf{Recaudo 2017--2019 (Mar~1).} El VPIP del informe con corte a febrero de 2020 se toma como el recaudo
+acumulado hasta diciembre de 2019. La diferencia con el VPIP de dic-2016 se reparte suponiendo un recaudo igual
+en términos reales (pesos de 2012) en cada uno de los tres años.
 
-\item \textbf{Pago DR8} No se encontró evidencia de pago de DR8 en Mar 1, así que se toma como 0.
+\item \textbf{Validación del VPIP (Mar~1).} Al aplicar el método a 2020--2021, años con datos reales, la diferencia con el VPIP reportado es de 2{,}7~\%.
 
-\item \textbf{Sensibilidad} La TMAR se evalúa entre $0\%$ y $20\%$.
+\item \textbf{Compensación COVID-19 (Mar~1).} Se incluye en 2020 la compensación reconocida por la ANI por el menor
+recaudo del peaje Aburrá durante la exención de peajes (26 de marzo a 31 de mayo de 2020), de \$2.954.204.800
+corrientes sin FOSEVI (Otrosí 11).
 
-\item \textbf{Recaudo 2017-2019} El VPIP del informe con corte a febrero de 2020 se toma como el recaudo acumulado hasta diciembre de 2019.
+\item \textbf{Pago DR8 (Mar~1).} No se encontró evidencia de pago de DR8 en Mar~1, así que se toma como 0.
+
+\item \textbf{Sensibilidad.} La TMAR se evalúa entre 0~\% y 20~\% \cite{dnp2022res1092, piraquive2018harberger}.
 
 
 \item\textbf{Crecimiento del recaudo de peajes}
@@ -453,9 +470,6 @@ mientras que el DR13 se considera exclusivamente dentro del análisis de riesgo.
   impuestos (no incluye servicio de deuda ni carga tributaria) y excluye
   conceptos sin cuantía pública verificable, como la compensación por el
   congelamiento tarifario de 2023.
-
-\item \textbf{Sensibilidad de la tasa.} Además de la TSD de 9~\%, se evalúan
-tasas entre 6~\% y 12~\% \cite{dnp2022res1092, piraquive2018harberger}.
 
 \item \textbf{Índices de precios.} Los contratos están expresados en pesos del
 Mes de Referencia (diciembre de 2012) \cite{ani2015contrato018}. El factor
@@ -511,8 +525,7 @@ comparan por el VP y el VA del costo fiscal.
 Los peajes son una transferencia de los usuarios al concesionario, y los
 aportes, compensaciones y DR8 son transferencias del Estado al concesionario.
 Para evitar doble conteo, una transferencia no se suma como beneficio y como
-costo en una misma perspectiva en los cálculos de DatosMar2. \cite{blank2012ingenieria}.
-
+costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012ingenieria}.
 
 
 \end{enumerate}
@@ -533,8 +546,36 @@ costo en una misma perspectiva en los cálculos de DatosMar2. \cite{blank2012ing
 % provisional ("Análisis de sensiblidad y de riesgo"), copiado del .docx;
 % parece un marcador de posición. "sensiblidad" sin corregir.
 \section{Análisis de Sensibilidad}
+\label{sec:sensibilidad}
 
-Análisis de sensiblidad y de riesgo
+
+\subsection{Sensibilidad a la TMAR}
+\begin{table}[htbp]
+  \centering
+  \caption{Sensibilidad del VP a la TMAR (MM COP de 2025)}
+  \label{tab:sens_tmar}
+  \begin{tabular}{rrrr}
+    \toprule
+    $i$ & VP Mar 1 & VP Mar 2 & Diferencia \\
+    \midrule
+    0\,\%  & 3.348,1 & 3.797,2 & 449,1 \\
+    6\,\%  & 889,8   & 1.225,7 & 335,9 \\
+    9\,\%  & 321,1   & 617,1   & 296,0 \\
+    12\,\% & $-$30,1 & 236,9   & 267,0 \\
+    15\,\% & $-$246,1& $-$0,5  & 245,6 \\
+    20\,\% & $-$432,0& $-$211,6& 220,4 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Con el propósito de evaluar la solidez de la selección ante variaciones en la tasa de descuento, se realizó un análisis de sensibilidad del valor presente (VP) de ambas alternativas, considerando tasas entre 0~\% y 20~\% y manteniendo constantes los flujos de caja. Este intervalo comprende tanto la TSD vigente del 9~\% \cite{dnp2022res1092} como la tasa del 12~\% aplicable al momento de la adjudicación de los contratos \cite{rodriguez2007reestimacion}.
+Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar tres escenarios. Para tasas inferiores al 11{,}68~\%, correspondiente a la TIR de Mar 1, ambas alternativas presentan un VP positivo. Entre el 11{,}68~\% y el 14{,}99~\%, únicamente Mar 2 resulta económicamente viable, mientras que, para tasas superiores al 14{,}99~\%, ninguna de las alternativas presenta un VP positivo.
+Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
+Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}.
+
+\subsection{Análisis de Riesgo}
+\label{sec:riesgo}
+% TODO (Persona C): escenarios de tráfico, sobrecostos y tasa de cambio.
 
 \section{Análisis Pestel}
 
