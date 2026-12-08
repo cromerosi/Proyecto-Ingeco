@@ -323,6 +323,13 @@ está en la hoja.
 
 \subsection{Perspectivas de evaluación} 
 
+Un mismo contrato APP produce flujos distintos según quién lo evalúe. Los
+peajes son un pago de los usuarios al concesionario; los aportes de la ANI,
+las compensaciones por menor recaudo y la diferencia de recaudo (DR8) son
+pagos del Estado al concesionario; el CAPEX y el OPEX son el consumo real de
+recursos de la economía. Sumar en un mismo flujo transferencias y beneficios
+cuenta dos veces el mismo valor \cite{blank2012ingenieria}. Por eso el
+análisis usa dos perspectivas que nunca se suman entre sí:
 
 \begin{itemize}
 \item \textbf{Proyecto APP ($F$).} Ingresos del concesionario (peajes,
@@ -525,7 +532,7 @@ comparan por el VP y el VA del costo fiscal.
 Los peajes son una transferencia de los usuarios al concesionario, y los
 aportes, compensaciones y DR8 son transferencias del Estado al concesionario.
 Para evitar doble conteo, una transferencia no se suma como beneficio y como
-costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012ingenieria}.
+costo en una misma perspectiva en los cálculos de la hoja \texttt{Datos\_Mar\_2} \cite{blank2012ingenieria}.
 
 
 \end{enumerate}
@@ -537,7 +544,7 @@ costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012
 % TODO (sin corregir): "pisibilidad" -> "posibilidad".
 \subsection{Flujos de Efectivo}
 \subsection{VP o VF y VA}
-\subsection{TIR y pisibilidad de múltiples TIR}
+\subsection{TIR y posibilidad de múltiples TIR}
 \subsection{B/C}
 \subsection{Gráficas VP vs i}
 
@@ -545,11 +552,11 @@ costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012
 % TODO: las cuatro secciones siguientes tienen el mismo texto
 % provisional ("Análisis de sensiblidad y de riesgo"), copiado del .docx;
 % parece un marcador de posición. "sensiblidad" sin corregir.
-\section{Análisis de Sensibilidad}
+\section{Análisis de Sensibilidad y de Riesgo}
 \label{sec:sensibilidad}
 
+\subsection{Análisis de sensibilidad}
 
-\subsection{Sensibilidad a la TMAR}
 \begin{table}[htbp]
   \centering
   \caption{Sensibilidad del VP a la TMAR (MM COP de 2025)}
@@ -569,17 +576,246 @@ costo en una misma perspectiva en los cálculos de Datos\_Mar\_2 \cite{blank2012
 \end{table}
 
 Con el propósito de evaluar la solidez de la selección ante variaciones en la tasa de descuento, se realizó un análisis de sensibilidad del valor presente (VP) de ambas alternativas, considerando tasas entre 0~\% y 20~\% y manteniendo constantes los flujos de caja. Este intervalo comprende tanto la TSD vigente del 9~\% \cite{dnp2022res1092} como la tasa del 12~\% aplicable al momento de la adjudicación de los contratos \cite{rodriguez2007reestimacion}.
+
 Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar tres escenarios. Para tasas inferiores al 11{,}68~\%, correspondiente a la TIR de Mar 1, ambas alternativas presentan un VP positivo. Entre el 11{,}68~\% y el 14{,}99~\%, únicamente Mar 2 resulta económicamente viable, mientras que, para tasas superiores al 14{,}99~\%, ninguna de las alternativas presenta un VP positivo.
+
 Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
+
 Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}.
 
-\subsection{Análisis de Riesgo}
+
+\subsection{Análisis de riesgo}
 \label{sec:riesgo}
-% TODO (Persona C): escenarios de tráfico, sobrecostos y tasa de cambio.
 
-\section{Análisis Pestel}
+\subsubsection{Asignación contractual}
+Las matrices de riesgo de los procesos de contratación \cite{ani2015matrices}
+reparten los riesgos entre el concesionario y la Nación
+(Tabla~\ref{tab:asignacion}). Además, el contrato garantiza un ingreso mínimo:
+si en los años 8, 13 o 18 el valor presente del recaudo generado es menor que
+el VPIP pactado, la ANI paga la diferencia de recaudo (DR)
+\cite{ani2015contrato014general, ani2015contrato018general}. Esa garantía es
+un pasivo contingente de la Nación.
 
-Análisis de sensiblidad y de riesgo
+\begin{table}[htbp]
+  \centering
+  \caption{Asignación contractual de los principales riesgos}
+  \label{tab:asignacion}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+                                   >{\raggedright\arraybackslash}X
+                                   >{\raggedright\arraybackslash}p{2.4cm}@{}}
+    \toprule
+    Área & Riesgo & Asignación \\
+    \midrule
+    Comercial & Menor recaudo de peajes (garantía VPIP) & Público \\
+    Ambiental y social & Imposibilidad de ubicar o cobrar en casetas de peaje & Público \\
+    Fuerza mayor & Eventos eximentes, consulta previa, demoras de licencias & Público \\
+    Construcción & Mayores cantidades en túneles por riesgo geológico & Compartido \\
+    Predial & Demoras y sobrecostos de adquisición de predios & Compartido \\
+    Ambiental & Sobrecostos de compensaciones socioambientales & Compartido \\
+    Financiero & No obtención del cierre financiero & Privado \\
+    Cambiario & Variación del peso frente a otras monedas & Privado \\
+    \bottomrule
+  \end{tabularx}
+
+  \smallskip
+  {\footnotesize\raggedright Fuente: matrices de riesgo de las licitaciones
+  \cite{ani2015matrices}.\par}
+\end{table}
+% TODO: la matriz de Mar 1 no se verificó visualmente (la de Mar 2 sí).
+
+\subsubsection{Riesgos materializados}
+Varios de esos riesgos ya ocurrieron (Tabla~\ref{tab:materializados}). En
+Mar~1 los eventos fueron puntuales; en Mar~2 el riesgo comercial asignado a la
+Nación se materializó durante casi todo el periodo de operación.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Riesgos materializados a 2026 (valores en pesos corrientes)}
+  \label{tab:materializados}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.4cm}
+                                   >{\raggedright\arraybackslash}X
+                                   >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Riesgo & Autopista al Mar 1 & Autopista al Mar 2 \\
+    \midrule
+    Recaudo &
+      Cobro suspendido por COVID-19 (mar.--may. de 2020), compensado con
+      \$2.954 millones (Otrosí 11) \cite{ani2015otrosiesmar1} &
+      Chaparral y Río Grande sin cobro desde 2018 (evento eximente) y Cirilo
+      desde jun. de 2021 (disturbios) \cite[pp.~234, 237]{peb2025informeDic};
+      reactivados en jul. de 2026 \cite{ani2026visoroetr} \\
+    Compensaciones por menor recaudo &
+      Solo la de COVID-19 &
+      \$226.037 millones liquidados en actas y \$202.615 millones pagados a
+      jun. de 2026, es decir, \$23.423 millones por pagar
+      \cite[tabs.~4-30, 4-31]{peb2026informeJul} \\
+    Garantía DR8 &
+      No requerida: el VPIP generado a 2023 superó el VPIP8
+      \cite[p.~5]{ani2015contrato014} &
+      Pagada: \$221.625 millones (2024--2025) \cite{ani2024actadr8},
+      \cite[tab.~4-32]{peb2025informeDic} \\
+    Garantía DR13 &
+      94~\% del VPIP13 a ene. de 2026 \cite{ani2026informeEjecutivoMar1} &
+      67,6~\% del VPIP13 a jul. de 2026 \cite[tab.~4-29]{peb2026informeJul};
+      no liquidada \\
+    Plazo de construcción &
+      Ampliaciones de UF1, UF3 y UF4 (Otrosíes 4 y 6)
+      \cite{ani2015otrosiesmar1}; obra terminada en 2022
+      \cite{ani2026aniscopioMar1} &
+      Eventos eximentes por ola invernal, paro nacional y sector Mutatá
+      \cite{ani2022eer}; acuerdo de transacción UF1--UF2 en 2025
+      \cite{ani2025transaccion} \\
+    Controversias &
+      Laudo arbitral ICDR de 2023 sobre la UF2 (Otrosí 12)
+      \cite{ani2015otrosiesmar1} &
+      Acta transaccional del DR8 \cite{ani2024actadr8} y acuerdo de
+      transacción \cite{ani2025transaccion} \\
+    Cambiario &
+      39~\% de los aportes con componente en dólares
+      \cite[p.~6]{ani2015contrato014}; crédito de USD 220 M
+      \cite{ani2026aniscopioMar1} &
+      42~\% de los aportes con componente en dólares
+      \cite[p.~5]{ani2015contrato018}; crédito de USD 501,7 M
+      \cite{ani2026aniscopioMar2} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+% TODO: confirmar el título y la fecha del informe ejecutivo de Mar 1
+% (ani2026informeEjecutivoMar1, documento M1-035) y el VPIP generado a 2023.
+
+\subsubsection{Matriz cualitativa}
+Cada riesgo se calificó con una probabilidad ($P$) y un impacto ($I$) de 1 a 4,
+con base en la evidencia de la Tabla~\ref{tab:materializados}; el puntaje es
+$P \times I$ (Tabla~\ref{tab:pxi}). Es un juicio del grupo, no una
+probabilidad observada.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Matriz cualitativa de riesgo ($P \times I$, escala 1--4)}
+  \label{tab:pxi}
+  \small
+  \begin{tabular}{@{}lcc@{}}
+    \toprule
+    Riesgo & Mar 1 & Mar 2 \\
+    \midrule
+    Demanda y recaudo                  & $2\times2=4$ & $4\times3=12$ \\
+    Garantías DR13/DR18                & $1\times2=2$ & $3\times3=9$ \\
+    Construcción y sobrecostos         & $1\times2=2$ & $2\times3=6$ \\
+    Retrasos                           & $2\times2=4$ & $3\times3=9$ \\
+    Financiación y tasa de interés     & $2\times2=4$ & $2\times3=6$ \\
+    Cambiario                          & $2\times2=4$ & $3\times3=9$ \\
+    Fiscal (giro de vigencias futuras) & $2\times3=6$ & $2\times3=6$ \\
+    Social y orden público             & $1\times2=2$ & $4\times4=16$ \\
+    Ambiental                          & $2\times2=4$ & $3\times3=9$ \\
+    Regulatorio                        & $3\times2=6$ & $3\times2=6$ \\
+    Contractual y controversias        & $3\times2=6$ & $3\times2=6$ \\
+    Operación y mantenimiento          & $2\times2=4$ & $2\times2=4$ \\
+    \midrule
+    \textbf{Total}                     & \textbf{48}  & \textbf{98} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Mar~2 duplica el puntaje de Mar~1. Sus riesgos más altos (orden público,
+recaudo y garantías de ingreso) son justamente los que el contrato asigna a la
+Nación.
+% TODO (Persona C): escenarios de riesgo (fase 2).
+
+\section{Análisis PESTEL}
+\label{sec:pestel}
+
+El análisis PESTEL describe el entorno polt´iico, rvonomico, social,
+tecnolgico, ambiental y legal de las dos concesiones entre 2015 y 2026. Es
+cualitativo: no modifica los flujos ni los indicadores, p ero ayuda a
+interpretar los riesgos  y la decisión .
+
+\subsubsection{Político}
+Lasdos autopistas hacen parte del programa 4G , adoptado como política de
+Estado en el CONPES 3760 \cite{conpes3760}.  Sus aportes son vigencias futuras
+que se giran cada año según la priorización presupuestal ; en Mar~1 hubo un
+rezago en el giro frente al programa contractual
+\cite{ani2026informeEjecutivoMar1}. El valor de Mar~2 depende además de que el
+corredor Medellín-Urabá funcione completo,  incluido el Túnel del Toyo, una
+obra a cargo de otras entidades cuya entrada en operación se prevee para
+octubre de 2027 \cite{rcn2026toyo}.
+
+\subsubsection{Económico}
+Los aportes y las tarifas se indexan al IPC, lo que protege los valores reales
+pero sube la carga fiscal en pesos corrientes en años de alta inflación, como
+2022 y 2023 \cite{dane2026ipc}. El 39~\% de los aportes de Mar~1 y el 42~\% de
+los de Mar~2 tienen componente en dólares \cite[p.~6]{ani2015contrato014},
+\cite[p.~5]{ani2015contrato018}, y los dos concesionarios tienen  deuda en
+dólares \cite{ani2026aniscopioMar1, ani2026aniscopioMar2}. Mar~2 depende más
+de los pagos del Estado, porque su recaudo de peajes es mucho menor .
+
+\subsubsection{Social}
+Mar~2 atraviesa una región históricamente aislada, y su integración con el
+centro del país es el principal beneficio del proyecto. También es su mayor
+fuente de conflicto: los peajes de Chaparral y Río Grande estuvieron sin cobro
+desde 2018 por un evento eximente y el de Cirilo desde junio de 2021 por
+disturbios \cite[pp.~234, 237]{peb2025informeDic}; los tres se reactivaron en
+julio de 2026 \cite{ani2026visoroetr}. El paro nacional de 2021 también se
+declaró evento eximente \cite{ani2022eer}. En Mar~1 no se documentaron
+conflictos tarifarios relevantes, y su peaje de Aburrá registró entre 3,6 y
+4,1 millones de pasos al año entre 2023 y 2025 \cite{ani2026aniscopioMar1}.
+
+\subsubsection{Tecnológico}
+Las dos concesiones incluyen tuneles: el segundo tubo del Túnel de Occidente
+en Mar~1 y el Túnel de Fuemia en Mar~2 \cite{ani2015contrato014,
+ani2015contrato018}. Mar~1 está terminado. En Mar~2, los otrosíes cambiaron la
+ventilación del túnel y la tecnología de cobro de peajes (Otrosíes 7 y 8)
+\cite{ani2015otrosiesmar2}; a noviembre de 2026 su avance de obra era de
+99,66~\% \cite{ani2026aniscopioMar2}.
+
+\subsubsection{Ambiental}
+El corredor cruza la cordillera Occidental y zonas de alta pluviosidad del
+Urabá. En Mar~2 la ola invernal se declaró evento eximente \cite{ani2022eer}.
+Mar~1 tiene una subcuenta de compensaciones ambientales más grande: 37.979
+millones de pesos de diciembre de 2012, frente a 16.845 millones en Mar~2
+\cite[p.~31]{ani2015contrato014}, \cite[p.~30]{ani2015contrato018}.
+
+\subsubsection{Legal}
+Las Leyes 1508 de 2012 y 1682 de 2013 dan el marco de las APP y de la
+infraestructura de transporte \cite{ley1508, ley1682}. Las garantías de
+ingreso y las compensaciones por decisiones estatales son pasivos
+contingentes de la Nación. Mar~1 acumula 13 otrosíes y un laudo arbitral
+\cite{ani2015otrosiesmar1}; Mar~2 tiene 9 otrosíes, un acta transaccional por
+el DR8 y un acuerdo de transacción por las UF1 y UF2 \cite{ani2015otrosiesmar2,
+ani2024actadr8, ani2025transaccion}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Síntesis del análisis PESTEL}
+  \label{tab:pestel}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.2cm}
+                                   >{\raggedright\arraybackslash}X
+                                   >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Dimensión & Autopista al Mar 1 & Autopista al Mar 2 \\
+    \midrule
+    Político & Exposición media: rezago en el giro de aportes &
+      Exposición alta: depende del Túnel del Toyo y de los aportes \\
+    Económico & Exposición media: 39~\% de aportes con componente en dólares &
+      Exposición alta: 42~\% en dólares y mayor dependencia fiscal \\
+    Social & Exposición baja: recaudo estable &
+      Exposición alta: peajes sin cobro entre 2018 y 2026 \\
+    Tecnológico & Exposición baja: obra terminada &
+      Exposición baja: obra casi terminada \\
+    Ambiental & Exposición media: mayor compensación ambiental &
+      Exposición media: ola invernal \\
+    Legal & Exposición media: otrosíes y laudo arbitral &
+      Exposición alta: DR8 pagado y DR13 pendiente \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+En síntesis, Mar~2 está más expuesto en lo político, lo económico, lo social y
+lo legal, y la mayoría de esos riesgos los asume la Nación. Su principal
+fortaleza es la integración del Urabá, un beneficio que no se monetizó en este
+análisis.
 
 \section{Evaluación de Alternativas}
 
