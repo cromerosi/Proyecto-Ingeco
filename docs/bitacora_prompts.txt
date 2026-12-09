@@ -1,0 +1,134 @@
+BITACORA DE PROMPTS - REVISION, VERIFICACION, TABLAS, FORMATO LATEX E INCONSISTENCIAS
+Proyecto Final Ingenieria Economica (Persona B: Mar 2 y comparacion)
+Nota: se indica la fecha del chat; la herramienta no registra la hora de cada mensaje,
+salvo en el ultimo chat (9-dic-2026).
+
+======================================================================
+CHAT 1: "LaTeX en GitHub Actions" (5-dic-2026)
+======================================================================
+
+[1] Categoria: LaTeX y revision
+Te cargué los documentos del archivo (.tex, .bib). Quiero dejarlos en el git https://github.com/cromerosi/Proyecto-Ingeco
+Revisa si puedes entrar al git y dime cómo cargarlos y en dónde para que compile el LaTex y nos muestre bien el preview
+
+[2] Categoria: Formato LaTeX
+Guarda memoria, no estamos siendo rigurosos con el código por lo que solo es para el documento: estoy editando todo en github directamente con commits a la rama principal.
+Also, los requisitos del documento dan un formato muy espeecífico (15, interlineado, times nr) deja el documento en ese formato.
+Dame el paso a paso para compilar y ver el preview con github actions
+
+[3] Categoria: Tabla
+Perfecto, empezemos con la sección de descripción de proyectos utilizados. Dame en latex una tabla comparativa con la info de las dos alternativas, no incluyas datos pero sí las columnas y yo las lleno
+
+[4] Categoria: LaTeX (error de compilacion)
+Me imprime con errores
+
+[5] Categoria: LaTeX (PDF de GitHub Actions)
+No se me actualiza el pdf de las actions. Rta corta
+
+[6] Categoria: Verificacion de datos
+Busca en internet la fecha de inicio para actualizar el supuesto. No la viste en el drive?
+
+======================================================================
+CHAT 2: "Flujos de efectivo en Excel" (5 y 6-dic-2026)
+======================================================================
+
+[7] Categoria: Revision e inconsistencias
+Revisa la estructura que tenemo spensada para el doc.
+Verifica por errores e inconsistencias y si hay algo que creas que te sirva apóyate para hacerlo. Recuerda siempre verificar si se tienen que actualizar los supuestos y preguntarme si tienes dudas.
+
+[8] Categoria: Referencias (bib)
+Genérame las citas bien.
+
+[9] Categoria: Formato IEEE de citas
+Lo mejor que te tengo pa los peajes es esta tabla pq no están en funcionamiento. Also, dame el número de la cita de IEEE pa ponerlo en mi tablita :3 breve
+
+[10] Categoria: Formato IEEE de citas
+No me des la cita con su número de IEEE, sino el supuesto con el número IEEE de su cita correspondiente
+
+[11] Categoria: Inconsistencia (referencias)
+Tienes un error en las referencias. No sé de dónde estás sacando los aportes ANI, porque estas son las referencias y la 3 no corresponde
+
+[12] Categoria: Verificacion de datos
+Se supone que los aportes ANI están en la página https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/7 ? EN qué parte para contrastar?
+
+[13] Categoria: Verificacion de datos
+De dónde sacaste 2035-2040? Dame el archivo y la fuente
+
+[14] Categoria: Revision
+Esto estpa bien? (Revisando una tabla en el ANISCOPIO)
+
+[15] Categoria: Revision
+Conseguí un acta DR8 PERO NO sé si sirva. Rta corta https://drive.google.com/drive/u/1/folders/1xA653DjenO4vjUZXAlVB0E-L7hx0GPQX
+
+[16] Categoria: Revision
+mira, sirven? DIme si me falta alguno. rta corta (Mostrándole los supuestos para la sección de flujos en el Excel)
+
+[17] Categoria: Revision de texto (comparar texto con imagen)
+Estos son los supuestos que tenemos hasta ahora,
+
+%SUpuestos del doc
+
+Dame los que falten en el texto que sí estén en la imagen, y después dame todas las bib que tenga qeu añadir
+
+[18] Categoria: Verificacion del Excel
+Puedes acceder al excel en la pestaña Datos_Mar 2 y verificar si todo está bien? rta corta. No sé si en las últimas columna estoy usando PIP bien
+
+[19] Categoria: Verificacion (bib)
+Esto ya está? en bib
+
+Responde mi pregunta con rta corta y dime qué más me falta de datos
+
+[20] Categoria: Verificacion de datos (comentario sobre compensaciones_mar2.md)
+Esto es lo que realmente se pagó si? El factor para pasarlo a 2025 es la col J de mi excel?
+
+[21] Categoria: Inconsistencia (perspectiva)
+Recuerda que estamos tomando las cosas desde la perspectiva del estado. Sí lo estás haciendo así? Sí se debería hacer así?
+
+[22] Categoria: Crear tabla
+Nada, gracias. Puedes acceder al excel? No sé cómo hacer esa vuelta. Ya anoté los supuestos para los valores de EF y F, pero ahora hago otra tabla años, t, y EF y F? rta corts
+
+======================================================================
+CHAT 3: "Cálculo de EF descontado" (6-dic-2026)
+======================================================================
+
+[23] Categoria: Revision y errores
+Cálculo de Flujos. DIme el contexto que tienes y si tienes dudas o ves errores.
+
+[24] Categoria: Revision
+VP (F) no me dio eso. La suma de los flujos descontados me dio 509,48.  Revisa
+Además explícame mejor las funciones PMT, ITT, OMT
+
+[25] Categoria: Inconsistencia
+No tiene sentido contar la columna I en Ingresos y también en Egreso Fiscal.
+
+[26] Categoria: Verificacion
+Si la TIR nos dio mayor a 9% de la TSD, está bien cierto? Es la tasa que el proyecto dio para su propia inv inicial vdd?
+
+[27] Categoria: Revision e inconsistencias
+Revisa el excel. Creo que ya no vamos a hacer PESTEL ponderado, entonces ajústate a eso. Mira que la info esté bien y que no hayan inconsistencias
+
+======================================================================
+CHAT 4: "Documentos actualizados del repo" (9-dic-2026)
+======================================================================
+
+[28] Categoria: Revision
+Revisa lo qu eha sido actualizado y dime qué cambia de lo que me falta por hacer yo
+
+[29] Categoria: Formato
+Máximo cuántas páginas se podían tener? rta corta
+
+[30] Categoria: Inconsistencia (rango de sensibilidad)
+Para lo de la sensiblidad, en la pestaña de indicadores variamos la i de0  20%, esa no fue nuestra sensibilidad ? 6-12 sería incorrecto entonces no?
+
+[31] Categoria: Revisar texto
+Dame una lista itemizada aclarando los puntos fuertes de Mar 2
+
+[32] Categoria: Formato LaTeX
+Cómo añado al final un .txt con la bitácora de prompts?
+
+======================================================================
+CHAT 5: Lista de prompts (9-dic-2026, 11:05 a. m.)
+======================================================================
+
+[33] Categoria: Revision (bitacora)
+Dame una lista con los prompts que te he dado en esta conversación con fecha y hora y quiero el mensaje exacto como yo te lo escribí
