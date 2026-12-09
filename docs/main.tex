@@ -319,7 +319,6 @@ reúnen en \texttt{Indicadores\_Resumen}. Todas las fórmulas toman la TMAR de
 una sola celda, de modo que la sensibilidad se obtiene cambiando ese valor. En
 este documento solo se presentan los resultados; el detalle de cada cálculo
 está en la hoja.
-% TODO: completar [resultado]
 
 \subsection{Perspectivas de evaluación} 
 
@@ -543,8 +542,86 @@ costo en una misma perspectiva en los cálculos de la hoja \texttt{Datos\_Mar\_2
 % a subsecciones. Contenido pendiente.
 % TODO (sin corregir): "pisibilidad" -> "posibilidad".
 \subsection{Flujos de Efectivo}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Totales sin descontar de los flujos 2015--2040 (MM COP de 2025)}
+  \label{tab:flujos}
+  \begin{tabular}{lrr}
+    \toprule
+    Componente & Mar 1 & Mar 2 \\
+    \midrule
+    Peajes                 & 2.928,4    & 1.392,0 \\
+    Aportes ANI            & 6.039,1    & 6.838,8 \\
+    Compensaciones         & 4,3        & 225,8 \\
+    DR8                    & 0,0        & 235,3 \\
+    \midrule
+    Ingresos               & 8.971,8    & 8.691,8 \\
+    CAPEX                  & 2.692,1    & 2.601,8 \\
+    OPEX                   & 2.931,5    & 2.292,9 \\
+    \midrule
+    Flujo neto ($F$)       & 3.348,1    & 3.797,2 \\
+    Egreso fiscal ($G$)    & $-$6.043,4 & $-$7.299,9 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Para la construcción de los flujos de caja se realizó una estimación anual para el periodo comprendido entre 2015 y 2040, considerando los ingresos por peajes, los aportes de la ANI, las compensaciones y los recursos asociados al DR8, así como los egresos correspondientes al CAPEX y al OPEX. De esta manera, el flujo neto de cada periodo se obtuvo mediante la suma de las fuentes de ingreso y financiación, menos los costos de inversión y operación. El detalle de los valores y su distribución anual se encuentra disponible en la hoja de cálculo correspondiente al Anexo A, y sus totales se resumen en la Tabla~\ref{tab:flujos}.
+
+Al comparar las fuentes de financiación, se evidencia una diferencia importante entre ambas alternativas. Mar 1 presenta una mayor capacidad de recaudo por peajes, con 2.928 MM frente a los 1.392 MM de Mar 2, es decir, más del doble. En contraste, Mar 2 muestra una mayor dependencia de los recursos públicos, dado que recibe mayores aportes de la Nación y cuenta adicionalmente con compensaciones y recursos del DR8, componentes cuya participación en Mar 1 es prácticamente inexistente.
+
+En cuanto a los costos, las dos alternativas presentan costos de inversión relativamente similares, con un CAPEX de 2.692 MM para Mar 1 y de 2.602 MM para Mar 2. Sin embargo, los costos de operación muestran una diferencia más significativa: Mar 1 registra un OPEX de 2.932 MM, superior a los 2.293 MM correspondientes a Mar 2.
+
+Como resultado, Mar 2 alcanza un flujo neto acumulado superior, de 3.797 MM frente a los 3.348 MM de Mar 1. No obstante, esta mayor generación de recursos viene acompañada de un mayor compromiso fiscal: el egreso para el Estado asciende a 7.300 MM en Mar 2, mientras que en Mar 1 es de 6.043 MM, lo que representa una diferencia de 1.256 MM. En consecuencia, aunque Mar 2 ofrece un mayor flujo neto sin descontar, también exige un esfuerzo fiscal más elevado por parte de la Nación. Este resultado refleja el mismo dilema identificado en la evaluación mediante el VP: un mayor flujo en la perspectiva financiera ($F$) no implica necesariamente un menor costo para el Estado.
+
 \subsection{VP o VF y VA}
+
+\begin{table}[htbp]
+  \centering
+  \caption{VP y VA de las alternativas a la TMAR de 9~\% (MM COP de 2025)}
+  \label{tab:vp_va}
+  \begin{tabular}{lrrr}
+    \toprule
+    Indicador & Mar 1 & Mar 2 & Diferencia \\
+    \midrule
+    VP ($F$)  & 321,1      & 617,1      & 296,0 \\
+    VA ($F$)  & 32,7       & 62,8       & 30,1 \\
+    VP ($G$)  & $-$2.349,1 & $-$2.764,5 & $-$415,4 \\
+    VA ($G$)  & $-$239,1   & $-$281,4   & $-$42,3 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Como se observa en la Tabla~\ref{tab:vp_va}, ambos proyectos presentan un VP positivo a una TSD del 9~\%, lo que indica que sus rendimientos superan el costo de oportunidad social del capital. En particular, Mar 1 genera un VP de 321,1 MM, mientras que Mar 2 alcanza los 617,1 MM.
+
+Al comparar las alternativas, Mar 2 genera 296,0 MM adicionales en valor presente, equivalentes a 30,1 MM más anuales durante el horizonte de evaluación de 25 años. Dado que se trata de proyectos mutuamente excluyentes con el mismo horizonte de evaluación, la comparación mediante VP o VA conduce a la misma decisión, por lo que no resulta necesario calcular el VF.
+
+Sin embargo, es importante considerar el componente fiscal de la decisión: desde la perspectiva fiscal ($G$), Mar 1 representa un costo menor para el Estado en 415,4 MM en valor presente respecto a Mar 2. Por tanto, aunque Mar 2 ofrece un mayor VP en la perspectiva financiera ($F$), también implica un mayor costo para la Nación. Este aspecto debe tenerse en cuenta en el análisis integral de las alternativas, desarrollado en la Sección~\ref{sec:evaluacion}.
+
 \subsection{TIR y posibilidad de múltiples TIR}
+
+\begin{table}[htbp]
+  \centering
+  \caption{TIR, TIRM y prueba de múltiples TIR (perspectiva $F$)}
+  \label{tab:tir}
+  \begin{tabular}{lrr}
+    \toprule
+    Indicador & Mar 1 & Mar 2 \\
+    \midrule
+    TIR (\% E.A. real)                    & 11,68 & 14,99 \\
+    TIRM (\% E.A. real)                   & 9,85  & 10,80 \\
+    Cambios de signo del flujo            & 1     & 1 \\
+    Cambios de signo acumulado (Norström) & 1     & 1 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Los resultados de la Tabla~\ref{tab:tir} muestran que ambas alternativas presentan una TIR superior a la TMAR del 9~\%, por lo que los dos proyectos son aceptables en la perspectiva financiera ($F$). Este resultado es consistente con el análisis realizado mediante el VP, en el cual ambas alternativas también registraron valores positivos.
+
+En cuanto al comportamiento de los flujos de caja, cada proyecto presenta un único cambio de signo: los flujos son negativos durante la etapa de construcción (2016--2020 en Mar 1 y 2016--2022 en Mar 2) y se vuelven positivos a partir de 2021 y 2023, respectivamente. Asimismo, el flujo acumulado presenta un solo cambio de signo, cumpliendo con el criterio de Norström. Estas condiciones permiten establecer que cada proyecto tiene una TIR única, descartando la posibilidad de obtener múltiples tasas internas de retorno.
+
+No obstante, dado que Mar 1 y Mar 2 son alternativas mutuamente excluyentes, la selección no debe fundamentarse únicamente en cuál presenta la TIR más elevada. La decisión debe respaldarse mediante la comparación de sus valores presentes (Tabla~\ref{tab:vp_va}) o el cálculo de la TIR incremental correspondiente a Mar 2 menos Mar 1. Adicionalmente, la Tasa Interna de Retorno Modificada (TIRM), calculada con una tasa del 9~\%, confirma el mismo orden de preferencia, situando a Mar 2 por encima de Mar 1.
+
 \subsection{B/C}
 \subsection{Gráficas VP vs i}
 
@@ -581,7 +658,7 @@ Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar 
 
 Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
 
-Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}.
+Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:riesgo}.
 
 
 \subsection{Análisis de riesgo}
@@ -818,6 +895,7 @@ fortaleza es la integración del Urabá, un beneficio que no se monetizó en est
 análisis.
 
 \section{Evaluación de Alternativas}
+\label{sec:evaluacion}
 
 Análisis de sensiblidad y de riesgo
 
