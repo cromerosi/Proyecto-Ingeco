@@ -529,12 +529,90 @@ costo en una misma perspectiva en las hojas de cálculo de los dos proyectos \ci
 % =====================================================================
 \section{Resultados}
 
-% TODO: en el .docx estos cinco puntos eran una lista A.--E.; se pasaron
-% a subsecciones. Contenido pendiente.
+Los resultados se calcularon en la hoja de Google Sheets (Anexo~A) con la TMAR
+de 9~\%, en miles de millones (MM) de pesos de diciembre de 2025.
+
 \subsection{Flujos de Efectivo}
+La Tabla~\ref{tab:flujos} presenta el flujo neto anual de cada concesión en la
+perspectiva $F$. Los dos flujos son negativos durante la construcción y se
+vuelven positivos cuando termina el grueso de la obra y entran los aportes de
+la ANI: Mar~1 desde 2021 y Mar~2 desde 2023. Sin descontar, suman 3.348,1~MM
+en Mar~1 y 3.797,2~MM en Mar~2. Desde 2035, cuando terminan sus aportes, el
+flujo de Mar~2 baja a menos de 10~MM al año, porque su recaudo apenas cubre el
+OPEX. El egreso fiscal ($EF$) es negativo en todos los años con aportes y
+suma, sin descontar, 6.043,4~MM en Mar~1 y 7.299,9~MM en Mar~2.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Flujo neto anual en la perspectiva $F$ (MM COP de dic-2025)}
+  \label{tab:flujos}
+  \small
+  \begin{tabular}{@{}crr@{\hspace{2em}}crr@{}}
+    \toprule
+    Año & Mar 1 & Mar 2 & Año & Mar 1 & Mar 2 \\
+    \midrule
+    2015 & 0,0 & 0,0 & 2028 & 469,7 & 455,7 \\
+    2016 & $-$84,2 & $-$91,7 & 2029 & 472,2 & 457,3 \\
+    2017 & $-$43,0 & $-$103,4 & 2030 & 474,9 & 458,9 \\
+    2018 & $-$505,0 & $-$89,5 & 2031 & 173,4 & 460,5 \\
+    2019 & $-$887,1 & $-$370,2 & 2032 & 176,2 & 462,2 \\
+    2020 & $-$565,1 & $-$430,4 & 2033 & 178,9 & 463,9 \\
+    2021 & 37,1 & $-$596,3 & 2034 & 181,8 & 465,7 \\
+    2022 & 267,9 & $-$153,9 & 2035 & 184,7 & 9,1 \\
+    2023 & 432,7 & 396,7 & 2036 & 187,7 & 1,1 \\
+    2024 & 430,1 & 569,9 & 2037 & 144,5 & 3,0 \\
+    2025 & 455,7 & 523,0 & 2038 & 147,6 & 4,9 \\
+    2026 & 461,1 & 439,9 & 2039 & 43,0 & 6,8 \\
+    2027 & 467,1 & 445,3 & 2040 & 46,2 & 8,8 \\
+    \bottomrule
+  \end{tabular}
+
+  \smallskip
+  {\footnotesize\raggedright Flujos al final de cada año; $t = 0$ en 2015.\par}
+\end{table}
+
 \subsection{VP o VF y VA}
+Las dos concesiones tienen VP positivo en $F$ a la TMAR
+(Tabla~\ref{tab:indicadores}): 321,1~MM en Mar~1 y 617,1~MM en Mar~2, así
+que las dos son viables. El VF a 2040 y el VA mantienen el mismo orden, porque el
+horizonte es común (ecuaciones \eqref{eq:vp_vf} y \eqref{eq:va}). En $EF$, el
+costo para el Estado en valor presente es de 2.349,1~MM en Mar~1 y de
+2.764,5~MM en Mar~2.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Indicadores a la TMAR de 9~\% (MM COP de dic-2025)}
+  \label{tab:indicadores}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Indicador & Mar 1 & Mar 2 \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textit{Perspectiva $F$}} \\
+    VP                                   & 321,1    & 617,1    \\
+    VF a 2040                            & 2.768,6  & 5.321,3  \\
+    VA (MM/año)                          & 32,7     & 62,8     \\
+    TIR                                  & 11,68~\% & 14,99~\% \\
+    TIRM                                 & 9,85~\%  & 10,80~\% \\
+    Cambios de signo (flujo / acumulado) & 1 / 1    & 1 / 1    \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textit{Perspectiva $EF$}} \\
+    VP                                   & $-2.349,1$ & $-2.764,5$ \\
+    VA (MM/año)                          & $-239,1$   & $-281,4$   \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
 \subsection{TIR y posibilidad de múltiples TIR}
-\subsection{B/C}
+El flujo $F$ de cada concesión cambia de signo una sola vez, y su flujo
+acumulado también, con un saldo final distinto de cero. Por la regla de
+Descartes y el criterio de Norstrom, cada proyecto tiene una única TIR
+(ecuación \eqref{eq:tir}): 11,68~\% en Mar~1 y 14,99~\% en Mar~2. Las dos
+superan la TMAR, lo que coincide con sus VP positivos. La TIRM
+(ecuación \eqref{eq:tirm}), que reinvierte los flujos a la TMAR, es de
+9,85~\% y 10,80~\%. El flujo $EF$ no tiene TIR, porque todos sus valores son
+egresos. El flujo incremental entre los dos proyectos sí cambia de signo
+varias veces; se analiza en la evaluación de alternativas.
 
 \subsection{Relación beneficio/costo}
 \label{sec:bc}
