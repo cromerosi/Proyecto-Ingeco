@@ -100,8 +100,7 @@ PESTEL.}}
 % =====================================================================
 \section{Introducción}
 
-% TODO (ortografía, sin corregir): "colombia" -> "Colombia".
-La brecha de infraestructura vial en colombia ha representado
+La brecha de infraestructura vial en Colombia ha representado
 históricamente un rezago respecto a países aledaños, que ha limitado su
 competitividad como país. Con el propósito de cerrar la brecha, el
 Gobierno nacional lanzó en 2013 el programa 4G de concesiones viales, el
@@ -109,14 +108,13 @@ cual se pretendía fuera ejecutado por la ANI financiado entre el sector
 público y privado. Se buscaba mantener, construir, operar las vías con
 financiamiento privado a cambio de aportes de los peajes \cite{conpes3760}.
 
-% TODO (sin corregir): "176 Km" y "254 kM" -> unidad "km"; ". conectando"
-% empieza en minúscula tras punto; la longitud de Mar 1 se cita con [8]
+% TODO: la longitud de Mar 1 se cita con [8]
 % (contrato de Mar 2): ¿debería citarse también el contrato 014 de 2015?
-Algunos de los proyectos de este programa son las autopistas al mar 1 y
+Algunos de los proyectos de este programa son las Autopistas al Mar 1 y
 2, cuyos contratos son respectivamente el 014 y 018 de 2015
 \cite{ani2015contrato014}, \cite{ani2015contrato018}. Mar 1 se extiende
-176 Km y Mar 2 de Cañasgordas a Necoclí, con
-254 kM \cite{ani2015contrato018}. conectando Medellín y Antioquia con la zona Caribe del
+176 km y Mar 2 de Cañasgordas a Necoclí, con
+254 km \cite{ani2015contrato018}, conectando Medellín y Antioquia con la zona Caribe del
 país.
 
 Inicialmente trabajaremos bajo el supuesto de que solo será posible
@@ -147,7 +145,7 @@ de Planeación (DNP) estableció una Tasa Social de Descuento (TSD) de 9~\% efec
 de inversión pública, exceptuando iniciativas ambientales, que emplean tasas decrecientes según el horizonte (Resolución 1092 de 2022)
 \cite{dnp2022res1092}. Esta cifra reemplaza el 12~\% usado históricamente en Colombia desde finales de los sesenta \cite{rodriguez2007reestimacion}
 y se fundamenta en la actualización de la metodología de Harberger con Cuentas Nacionales de 2015 \cite{piraquive2018harberger}.
-Esta metodología estima la productividad marginal del capital como razón entre el ingreso que se atribuye al capital y al cúmulo
+Esta metodología estima la productividad marginal del capital como razón entre el ingreso que se atribuye al capital y el cúmulo
 de capital en pesos constantes. La TSD se aplica de manera directa a los flujos en pesos constantes debido a que es una tasa real, garantizando
 la consistencia entre la tasa de descuento y los valores monetarios. Como los contratos de Mar~1 y Mar~2 se adjudicaron en 2015 bajo la tasa del
 12~\% y fijan tasas de descuento de ingresos (TDI) cercanas al 6{,}9~\% \cite{ani2015contrato014, ani2015contrato018}, la sensibilidad se evalúa entre
@@ -174,7 +172,7 @@ el costo de oportunidad del presupuesto público. Dado esto, la relación entre 
   \label{eq:fisher}
 \end{equation}
 Como se expresan todos los flujos en pesos constantes de diciembre de 2025, el descuento
-es realizado esrictamente con $i_r = 9~\%$ real y no se incorporan primas de riesgo
+es realizado estrictamente con $i_r = 9~\%$ real y no se incorporan primas de riesgo
 arbitrarias en la tasa; el riesgo se analiza de forma separada mediante sensibilidad y escenarios.
 
 \subsection{Métodos de Evaluación Económica}
@@ -248,7 +246,7 @@ $\Delta B / \Delta C \ge 1$.
 % =====================================================================
 \section{Descripción de Proyectos Utilizados}
 
-% TODO (nota del grupo): Datos de cada contrato y cosas imprtantes de
+% TODO (nota del grupo): Datos de cada contrato y cosas importantes de
 % los documentos de MAR1 y MAR2
 
 
@@ -278,7 +276,7 @@ $\Delta B / \Delta C \ge 1$.
     VPIP\textsuperscript{a} & \$497.979.574.061 & \$463.912.896.921 \\
     Aportes ANI\textsuperscript{a} & \$3.095.490.288.148 (21 aportes, 2018--2038)
       & \$3.505.394.421.871 (17 aportes, 2019--2035) \\
-    Porcentaje de los ANI en Dólares & 39~\% & 42~\% \\
+    Porcentaje de los aportes ANI en dólares & 39~\% & 42~\% \\
     TDI efectiva mensual & 0,5570~\% & 0,5630~\% \\
     \bottomrule
   \end{tabularx}
@@ -306,7 +304,7 @@ $\Delta B / \Delta C \ge 1$.
 \section{Metodología}
 
 % TODO (nota del grupo): Cómo se construyeron los flujos, los supuestos,
-% mención del anexo de google sheets
+% mención del anexo de Google Sheets
 La evaluación compara las dos concesiones como alternativas mutuamente
 excluyentes, bajo la premisa de que solo hay recursos públicos para una de
 ellas. Los flujos de efectivo se construyeron con los contratos de concesión,
@@ -378,14 +376,14 @@ Los cálculos de las dos perspectivas, proyecto APP ($F$) y egreso fiscal
 \begin{enumerate}
 
 \item \textbf{Base monetaria y tasa real.} Todos los flujos del diagnóstico están
-expresados en Miles de Millones (MM) de pesos colombianos (COP) constantes de diciembre de 2025,
-en los que se emplea el factor de indexación dic-2012 a dic-2025 $F_{2025}=1{,}95093$
-el cuál se encuentra validado frente al IPC del DANE. Al trabajar en términos reales, se aplica
+expresados en miles de millones (MM) de pesos colombianos (COP) constantes de diciembre de 2025,
+en los que se emplea el factor de indexación dic-2012 a dic-2025 $F_{2025}=1{,}95093$,
+el cual se encuentra validado frente al IPC del DANE. Al trabajar en términos reales, se aplica
 directamente la TSD del 9~\% real \cite{dnp2022res1092} sin ajuste por inflación.
 
 
 \item \textbf{Horizonte común y momento de los flujos.} Como periodo de estudio se toma
-un lapso común de 25 años (2015--2040, empezanco con $t=0$ en 2015 y los flujos son al final de cada año),
+un lapso común de 25 años (2015--2040, empezando con $t=0$ en 2015 y los flujos son al final de cada año),
 este lapso corresponde al plazo mínimo de la etapa de operación y mantenimiento \cite{ani2015contrato014general, ani2015contrato018general}.
 En este diagnóstico no se toma como supuesto la repetibilidad ni el valor residual en la perspectiva $F$, pues al vencer la concesión la
 infraestructura retorna a la Nación.
@@ -443,11 +441,11 @@ se toma como 0.
 \item \textbf{Sensibilidad.} La TMAR se evalúa entre 0~\% y 20~\% \cite{dnp2022res1092, piraquive2018harberger}.
 
 
-\item\textbf{Crecimiento del recaudo de peajes}
+\item\textbf{Crecimiento del recaudo de peajes.}
 El recaudo de Mar 2 se proyecta a partir de 2027 con una tasa de crecimiento
 constante $g$. Como las tarifas de peaje se actualizan con el IPC, y el 
 ingreso neto de peajes PIP depende del tráfico, se toma como supuesto a partir de esas dos
-cifras que el tráfico crecerá en corcondancia con la economía,
+cifras que el tráfico crecerá en concordancia con la economía,
 por lo que se toma $g$ como un aproximado del crecimiento del PIB nacional.
 
 Para 2026, se proyectó 2,6~\% para \cite{banrep2026ipm}; por lo que tomamos
@@ -461,7 +459,7 @@ La sensibilidad de g se evalúa en 0 y hasta 4 para ver su efecto en VP y TIR de
 Los aportes públicos estatales y de recaudo por concepto de peajes son la base para
 la estimación de los ingresos de cada proyecto. Los aportes de la Agencia Nacional de Infraestructura (ANI)
 se reparten en correspondencia con los cronogramas establecidos en los contratos de concesión \cite{ani2015contrato014, ani2015contrato018},
-siendo registrados al final del año correspondiente. A través de ANIscopio se recolectaron los datos historicos
+siendo registrados al final del año correspondiente. A través de ANIscopio se recolectaron los datos históricos
 de recaudo y los informes de interventoría. Para Mar~1, a partir del Valor Presente del Ingreso por Peaje se reconstruyen
 los valores que corresponden al periodo 2016--2019. Desde 2027, el recaudo se proyecta considerando una tasa de crecimiento real
 del tránsito del $2~\%$ anual. Para el caso de Mar~2, se incluyen las compensaciones por menor recaudo y el DR8 ejecutado,
@@ -518,7 +516,7 @@ En la perspectiva fiscal ($EF$), el costo para el Estado es
 \begin{equation}
   CF^{EF}_t = -\left(A_t + C_t + DR_t\right),
 \end{equation}
-o sea los recursos que salen del presupuesto público. Como todos sus
+o sea, los recursos que salen del presupuesto público. Como todos sus
 flujos son egresos, en $EF$ no se definen TIR ni B/C: las alternativas se
 comparan por el VP y el VA del costo fiscal.
 Los peajes son una transferencia de los usuarios al concesionario, y los
@@ -533,7 +531,6 @@ costo en una misma perspectiva en las hojas de cálculo de los dos proyectos \ci
 
 % TODO: en el .docx estos cinco puntos eran una lista A.--E.; se pasaron
 % a subsecciones. Contenido pendiente.
-% TODO (sin corregir): "pisibilidad" -> "posibilidad".
 \subsection{Flujos de Efectivo}
 \subsection{VP o VF y VA}
 \subsection{TIR y posibilidad de múltiples TIR}
@@ -542,8 +539,8 @@ costo en una misma perspectiva en las hojas de cálculo de los dos proyectos \ci
 
 % =====================================================================
 % TODO: las cuatro secciones siguientes tienen el mismo texto
-% provisional ("Análisis de sensiblidad y de riesgo"), copiado del .docx;
-% parece un marcador de posición. "sensiblidad" sin corregir.
+% provisional ("Análisis de sensibilidad y de riesgo"), copiado del .docx;
+% parece un marcador de posición.
 \section{Análisis de Sensibilidad y de Riesgo}
 \label{sec:sensibilidad}
 
@@ -718,19 +715,19 @@ Nación.
 \section{Análisis PESTEL}
 \label{sec:pestel}
 
-El análisis PESTEL describe el entorno polt´iico, rvonomico, social,
-tecnolgico, ambiental y legal de las dos concesiones entre 2015 y 2026. Es
-cualitativo: no modifica los flujos ni los indicadores, p ero ayuda a
-interpretar los riesgos  y la decisión .
+El análisis PESTEL describe el entorno político, económico, social,
+tecnológico, ambiental y legal de las dos concesiones entre 2015 y 2026. Es
+cualitativo: no modifica los flujos ni los indicadores, pero ayuda a
+interpretar los riesgos y la decisión.
 
 \subsubsection{Político}
-Lasdos autopistas hacen parte del programa 4G , adoptado como política de
-Estado en el CONPES 3760 \cite{conpes3760}.  Sus aportes son vigencias futuras
-que se giran cada año según la priorización presupuestal ; en Mar~1 hubo un
+Las dos autopistas hacen parte del programa 4G, adoptado como política de
+Estado en el CONPES 3760 \cite{conpes3760}. Sus aportes son vigencias futuras
+que se giran cada año según la priorización presupuestal; en Mar~1 hubo un
 rezago en el giro frente al programa contractual
 \cite{ani2026informeEjecutivoMar1}. El valor de Mar~2 depende además de que el
-corredor Medellín-Urabá funcione completo,  incluido el Túnel del Toyo, una
-obra a cargo de otras entidades cuya entrada en operación se prevee para
+corredor Medellín-Urabá funcione completo, incluido el Túnel del Toyo, una
+obra a cargo de otras entidades cuya entrada en operación se prevé para
 octubre de 2027 \cite{rcn2026toyo}.
 
 \subsubsection{Económico}
@@ -738,9 +735,9 @@ Los aportes y las tarifas se indexan al IPC, lo que protege los valores reales
 pero sube la carga fiscal en pesos corrientes en años de alta inflación, como
 2022 y 2023 \cite{dane2026ipc}. El 39~\% de los aportes de Mar~1 y el 42~\% de
 los de Mar~2 tienen componente en dólares \cite[p.~6]{ani2015contrato014},
-\cite[p.~5]{ani2015contrato018}, y los dos concesionarios tienen  deuda en
+\cite[p.~5]{ani2015contrato018}, y los dos concesionarios tienen deuda en
 dólares \cite{ani2026aniscopioMar1, ani2026aniscopioMar2}. Mar~2 depende más
-de los pagos del Estado, porque su recaudo de peajes es mucho menor .
+de los pagos del Estado, porque su recaudo de peajes es mucho menor.
 
 \subsubsection{Social}
 Mar~2 atraviesa una región históricamente aislada, y su integración con el
@@ -754,7 +751,7 @@ conflictos tarifarios relevantes, y su peaje de Aburrá registró entre 3,6 y
 4,1 millones de pasos al año entre 2023 y 2025 \cite{ani2026aniscopioMar1}.
 
 \subsubsection{Tecnológico}
-Las dos concesiones incluyen tuneles: el segundo tubo del Túnel de Occidente
+Las dos concesiones incluyen túneles: el segundo tubo del Túnel de Occidente
 en Mar~1 y el Túnel de Fuemia en Mar~2 \cite{ani2015contrato014,
 ani2015contrato018}. Mar~1 está terminado. En Mar~2, los otrosíes cambiaron la
 ventilación del túnel y la tecnología de cobro de peajes (Otrosíes 7 y 8)
@@ -811,11 +808,11 @@ análisis.
 
 \section{Evaluación de Alternativas}
 
-Análisis de sensiblidad y de riesgo
+Análisis de sensibilidad y de riesgo
 
 \section{Conclusiones}
 
-Análisis de sensiblidad y de riesgo
+Análisis de sensibilidad y de riesgo
 
 % =====================================================================
 % Referencias del .docx que aún no se citan en el texto.
