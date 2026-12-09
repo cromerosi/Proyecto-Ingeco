@@ -132,3 +132,60 @@ CHAT 5: Lista de prompts (9-dic-2026, 11:05 a. m.)
 
 [33] Categoria: Revision (bitacora)
 Dame una lista con los prompts que te he dado en esta conversación con fecha y hora y quiero el mensaje exacto como yo te lo escribí
+
+
+
+======================================================================
+Claude Code (Carlos): Lista de prompts (8-dic-2026, 10:00 p. m.)
+======================================================================
+Corrección de ortografía en main.tex
+=== PROMPT 1 ===
+
+Busca errores de ortografía, dime donde están, y corrigelos. No hagas commits ni push aún.
+
+=== PROMPT 2 ===
+
+Haz commit y push, pero en el comentario del commit deben quedar los 2 prompts que se usaron (este y el anterior), y lo que me acabas de poner en la terminal.
+
+=== RESPUESTA DE CLAUDE EN LA TERMINAL (al prompt 1) ===
+
+Terminé la revisión: corregí los errores, todos en `docs/main.tex`, y el documento compila sin errores. El primer intento con `latexmk` falló por archivos auxiliares truncados; al compilar desde cero con `pdflatex` y `biber` salió bien. No hice commit ni push. En el README y `referencias.bib` no encontré errores.
+
+## Corregido (líneas actuales)
+
+| Línea | Antes | Ahora |
+|---|---|---|
+| 103 | colombia | Colombia |
+| 113 | autopistas al mar | Autopistas al Mar |
+| 116 | 176 Km | 176 km |
+| 117 | 254 kM | 254 km |
+| 117 | `. conectando` | `, conectando` |
+| 148 | entre el ingreso… y **al** cúmulo | y **el** cúmulo |
+| 175 | esrictamente | estrictamente |
+| 279 | Porcentaje de los ANI en Dólares | Porcentaje de los **aportes** ANI en dólares |
+| 379 | Miles de Millones | miles de millones |
+| 380-381 | el cuál | , el cual |
+| 386 | empezanco | empezando |
+| 444 | Crecimiento del recaudo de peajes | con punto final, como los demás supuestos |
+| 448 | corcondancia | concordancia |
+| 462 | historicos | históricos |
+| 519 | o sea los | o sea, los |
+| 718 | polt´iico, rvonomico | político, económico |
+| 719 | tecnolgico | tecnológico |
+| 720 | p ero | pero |
+| 724 | Lasdos | Las dos |
+| 730 | se prevee | se prevé |
+| 754 | tuneles | túneles |
+| 811 y 815 | sensiblidad | sensibilidad |
+
+También quité espacios sobrantes en la sección PESTEL (líneas 721-740). En los comentarios corregí "imprtantes" y "google sheets", y borré las notas TODO sobre errores ya resueltos.
+
+## Por revisar (no lo toqué porque cambia el contenido)
+
+- **Línea 451:** "se proyectó 2,6 % para [cita]" está incompleta. Falta decir qué se proyectó, probablemente el crecimiento del PIB.
+- **Línea 452:** dice "sensibilidad de 0.4 %", pero la 456 dice que *g* va de 0 a 4. Quizás quisieron escribir "0–4 %". Si 0.4 es correcto, va con coma: 0,4 %.
+- **Líneas 811 y 815:** Evaluación de Alternativas y Conclusiones todavía tienen texto provisional.
+- **Líneas 87 y 89:** en el Resumen siguen los marcadores `[resultado]` y `[proyecto recomendado]`.
+- **Líneas 116 y 270:** la longitud de Mar 1 aparece como 176 km en el texto y "aprox. 180 km" en la tabla.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
