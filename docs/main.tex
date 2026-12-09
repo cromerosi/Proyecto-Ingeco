@@ -35,6 +35,10 @@
 \usepackage{booktabs}
 \usepackage{caption}
 \usepackage{xurl}
+
+% --- Anexos de imágenes: descomentar al activar los anexos ---
+
+\usepackage{subcaption}   % subfiguras (graphicx ya está cargado)
 \usepackage[hidelinks]{hyperref}
 
 % ---------- Títulos de sección estilo IEEE (I., A., 1)) ----------
@@ -1067,10 +1071,120 @@ podría favorecer a Mar~2.
 
 \printbibliography[title={Referencias}]
 
+
+
 \clearpage
 \appendix
+\section{Anexos}
+
 \section*{Anexo: Bitácora de uso de IA}
 \addcontentsline{toc}{section}{Anexo: Bitácora de uso de IA}
 \VerbatimInput[breaklines=true, fontsize=\footnotesize]{bitacora_prompts.txt}
+
+% =====================================================================
+% ANEXOS: capturas de fuentes. Para compilarlos: \iffalse -> \iftrue
+% y descomentar \usepackage{subcaption} en el preámbulo.
+% Ruta supuesta de las imágenes: carpeta anexos/ (ajustar si es otra).
+% =====================================================================
+\iffalse %esto está comentado pa que no se compilen siempre las imágenes
+\clearpage
+\appendix
+\section*{Anexos: capturas de las fuentes}
+\addcontentsline{toc}{section}{Anexos}
+\captionsetup[subfigure]{font=scriptsize}
+
+% \anx{archivo}{pie}: imagen a 0,3 del ancho, con pie corto
+\newcommand{\anx}[2]{%
+  \begin{subfigure}[t]{0.3\linewidth}\centering
+    \includegraphics[width=\linewidth]{anexos/#1}\caption{#2}%
+  \end{subfigure}\hfill}
+
+% --- A. Contrato 018 de 2015 y ficha ANIscopio ---
+\begin{figure}[htbp]\centering
+  \anx{1796526806698_image.png}{Parte General, Sec.~1.141 Reversión, p.~33}
+  \anx{1796526839870_image.png}{Parte General, Sec.~1.125 Etapa de Reversión}
+  \anx{1796527891923_image.png}{Ficha ANIscopio Mar~2: fechas, valor y CAPEX/OPEX}
+  \anx{1796528950904_image.png}{CAPEX y OPEX por UF (dic-2025)}
+  \anx{1796535131780_image.png}{Avance de obra ejecutado a nov-2026}
+  \caption{Fuentes contractuales y de ANIscopio
+    \cite{ani2015contrato018general, ani2026aniscopioMar2}.}
+  \label{fig:anx-contrato}
+\end{figure}
+
+% --- B. IPC y aportes ANI ---
+% TODO: crear la entrada .bib de los Informes Ejecutivos de Mar 2 (key provisional: aniInformeEjecutivoMar2).
+\begin{figure}[htbp]\centering
+  \anx{1796528511839_image.png}{IPC DANE, serie de empalme (fila de diciembre)}
+  \anx{1796532988392_image.png}{Informe Ejecutivo: aportes ANI totales (pesos 2020)}
+  \anx{1796533041401_image.png}{Informe Ejecutivo: aportes ANI totales (pesos 2019)}
+  \caption{Índice de precios y verificación de aportes ANI
+    \cite{dane2026ipc}.}
+  \label{fig:anx-ipc-aportes}
+\end{figure}
+
+% --- C. Recaudo de peajes (visor OETR) ---
+\begin{figure}[htbp]\centering
+  \anx{1796541590279_image.png}{Recaudo anual 2018--2026}
+  \anx{1796541730966_image.png}{Recaudo por peaje y año}
+  \anx{1796541824825_image.png}{Recaudo 2020}
+  \anx{1796541809861_image.png}{Recaudo 2025}
+  \caption{Recaudo anual de Mar~2 en pesos corrientes \cite{ani2026visoroetr}.}
+  \label{fig:anx-recaudo-anual}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+  \anx{1796542308558_image.png}{Ene-2026}
+  \anx{1796542317672_image.png}{Feb-2026}
+  \anx{1796542313838_image.png}{Mar-2026}
+  \anx{1796542304243_image.png}{Abr-2026}
+  \anx{1796542297074_image.png}{May-2026}
+  \anx{1796542293373_image.png}{Jun-2026}
+  \anx{1796542264921_image.png}{Jul-2026 (5 peajes)}
+  \anx{1796542257273_image.png}{Ago-2026}
+  \anx{1796542252594_image.png}{Sep-2026}
+  \caption{Recaudo mensual de 2026 \cite{ani2026visoroetr}.}
+  \label{fig:anx-recaudo-2026}
+\end{figure}
+
+% --- D. Compensaciones por menor recaudo ---
+\begin{figure}[htbp]\centering
+  \anx{1796542561855_image.png}{Tabla 4-30: actas 001A--008}
+  \anx{1796542558359_image.png}{Tabla 4-30: actas 009--018A}
+  \anx{1796542555103_image.png}{Tabla 4-30: actas 019--030}
+  \anx{1796542550493_image.png}{Tabla 4-30: actas 031--032 y total}
+  \anx{1796543159852_image.png}{Tabla 4-31: matriz de pagos a jun-2026}
+  \caption{Actas y pagos de compensaciones por menor recaudo
+    \cite{peb2026informeJul}.}
+  \label{fig:anx-compensaciones}
+\end{figure}
+
+% --- E. Matriz de pagos (dic-2025) y DR8 ---
+\begin{figure}[htbp]\centering
+  \anx{1796543410972_image.png}{Matriz de pagos de compensaciones, p.~243}
+  \anx{1796543442152_image.png}{Tabla 4-32: DR8 por UF y fechas de pago}
+  \caption{Verificación de pagos y Diferencia de Recaudo del año 8
+    \cite{peb2025informeDic, ani2024actadr8}.}
+  \label{fig:anx-dr8}
+\end{figure}
+
+% --- F. Informe de interventoría semestre I 2026 (opcional) ---
+\begin{figure}[htbp]\centering
+  \anx{1796526914656_image.png}{Aprobación del informe (radicado ANI)}
+  \anx{1796527030782_image.png}{Matriz de riesgos contractual}
+  \anx{1796527089209_image.png}{Sec.~3.3.4 Recaudo de peajes}
+  \caption{Informe de interventoría, semestre I de 2026 \cite{peb2026informeMar2}.}
+  \label{fig:anx-interventoria}
+\end{figure}
+
+% --- Excluidas por duplicadas o por no usarse en los cálculos ---
+% 1796533018347_image.png  (duplicado de 1796532988392)
+% 1796533061823_image.png  (duplicado de 1796533041401)
+% 1796543164079/168530/174126/177381_image.png (duplicados de la Tabla 4-30)
+% 1796543037716_image.png  (versión recortada de la matriz de pagos)
+% 1796541531981_image.png  (solo dic-2025; puede confundir)
+% 1796527989837/528024984/528167752_image.png (tarifas; no se usan en el flujo)
+% 1796562856370_image.png  (captura del propio Sheet; no es fuente)
+\fi
+
 
 \end{document}
