@@ -56,7 +56,7 @@ Se complementa con análisis de sensibilidad, de riesgo y PESTEL.
 Cada push a `main` compila el documento y publica una release numerada (`V1`, `V2`, …) con el PDF adjunto. Las anteriores siguen disponibles en la [lista de releases](https://github.com/cromerosi/Proyecto-Ingeco/releases).
 
 
-Sobre Claude como contribuidor del proyecto:
+##Sobre Claude como contribuidor del proyecto:
 
 Se encuentra en la pestaña de contribuidores una vista disponible que permite ver que solo realizó un commit. Para obtener información respecto a este, en terminal se puede realizar:
 
