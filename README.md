@@ -55,6 +55,32 @@ Se complementa con análisis de sensibilidad, de riesgo y PESTEL.
 
 Cada push a `main` compila el documento y publica una release numerada (`V1`, `V2`, …) con el PDF adjunto. Las anteriores siguen disponibles en la [lista de releases](https://github.com/cromerosi/Proyecto-Ingeco/releases).
 
+
+Sobre Claude como contribuidor del proyecto:
+
+Se encuentra en la pestaña de contribuidores una vista disponible que permite ver que solo realizó un commit. Para obtener información respecto a este, en terminal se puede realizar:
+
+
+# 1. Clonar el repositorio
+git clone https://github.com/cromerosi/Proyecto-Ingeco
+
+# 2. Acceder al proyecto
+cd Proyecto-Ingeco
+
+# 3. Actualizar referencias remotas
+git fetch --all
+
+# 4. Consultar información del commit
+git log --all --oneline --author="Claude"
+
+En este momento el commit no aparece en el historial de cambios de main debido a que la contribución fue removida, 
+se había utilizado originalmente para correcciones de estilo.
+
+<img width="1302" height="449" alt="image" src="https://github.com/user-attachments/assets/c9693848-2a9e-4b47-af6d-c0c73e739b3f" />
+
+
+
+
 ## Autores
 
 **S. Franco** · **J. Foglia** · **C. Romero**
