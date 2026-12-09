@@ -1097,12 +1097,13 @@ podría favorecer a Mar~2.
 \addcontentsline{toc}{section}{Anexos}
 \captionsetup[subfigure]{font=scriptsize}
 
+% Busca las imágenes en ../anexos/ (compilando desde docs/) o en anexos/ (Overleaf)
+\graphicspath{{../anexos/}{anexos/}}
 % \anx{archivo}{pie}: imagen a 0,3 del ancho, con pie corto
 \newcommand{\anx}[2]{%
   \begin{subfigure}[t]{0.3\linewidth}\centering
-    \includegraphics[width=\linewidth]{anexos/#1}\caption{#2}%
+    \includegraphics[width=\linewidth]{#1}\caption{#2}%
   \end{subfigure}\hfill}
-
 % --- A. Contrato 018 de 2015 y ficha ANIscopio ---
 \begin{figure}[htbp]\centering
   \anx{1796526806698_image.png}{Parte General, Sec.~1.141 Reversión, p.~33}
@@ -1119,7 +1120,7 @@ podría favorecer a Mar~2.
 % TODO: crear la entrada .bib de los Informes Ejecutivos de Mar 2 (key provisional: aniInformeEjecutivoMar2).
 \begin{figure}[htbp]\centering
   \anx{1796528511839_image.png}{IPC DANE, serie de empalme (fila de diciembre)}
-  \anx{1796532988392_image.png}{Informe Ejecutivo: aportes ANI totales (pesos 2020)}
+  \anx{1796533018347_image.png}{Informe Ejecutivo: aportes ANI totales (pesos 2020)}
   \anx{1796533041401_image.png}{Informe Ejecutivo: aportes ANI totales (pesos 2019)}
   \caption{Índice de precios y verificación de aportes ANI
     \cite{dane2026ipc}.}
