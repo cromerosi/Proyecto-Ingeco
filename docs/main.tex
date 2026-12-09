@@ -371,17 +371,8 @@ modificar los flujos.
 
 \subsection{Supuestos}
 
-Se busca evitar conteos duplicados de transacciones en peajes y aportes públicos,
-el diagnóstivo toma 3 perspectivas diferentes:
-
-\begin{enumerate}
-  \item Financiera del proyecto APP ($F$).
-  \item Fiscal del estado ($G$).
-  \item Social parcial ($S$).
-\end{enumerate}
-
-
-Estos cálculos comparten los siguientes supuestos:
+Los cálculos de las dos perspectivas, proyecto APP ($F$) y egreso fiscal
+($EF$), comparten los siguientes supuestos:
 
 
 \begin{enumerate}
@@ -444,7 +435,10 @@ en términos reales (pesos de 2012) en cada uno de los tres años.
 recaudo del peaje Aburrá durante la exención de peajes (26 de marzo a 31 de mayo de 2020), de \$2.954.204.800
 corrientes sin FOSEVI (Otrosí 11).
 
-\item \textbf{Pago DR8 (Mar~1).} No se encontró evidencia de pago de DR8 en Mar~1, así que se toma como 0.
+\item \textbf{Pago DR8 (Mar~1).} No hubo pago de DR8 en Mar~1: al año 8 (2023) el VPIP
+generado ya superaba el VPIP8 \cite[p.~5]{ani2015contrato014},
+\cite{ani2026informeEjecutivoMar1}, así que la garantía no se activó y el DR8
+se toma como 0.
 
 \item \textbf{Sensibilidad.} La TMAR se evalúa entre 0~\% y 20~\% \cite{dnp2022res1092, piraquive2018harberger}.
 
@@ -502,13 +496,11 @@ con el promedio mensual de julio a septiembre de 2026 \cite{ani2026visoroetr}.
 \item \textbf{Compensaciones y DR8 (Mar~2).} Las compensaciones por menor
 recaudo se registran en el año de pago, según la matriz de pagos de la
 interventoría (\$202.614.757.747 corrientes a junio de 2026)
-\cite{peb2026informeJul}. % TODO: decidir el tratamiento de los $23.423 millones materializados no pagados.
+\cite{peb2026informeJul}. Los \$23.423 millones liquidados y aún no pagados
+a esa fecha no entran en el caso base; se analizan como escenario de riesgo
+(Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}).
 El DR8 (\$221.625.032.064 corrientes) se registra en 2024 (UF2--UF6) y 2025
 (UF1) \cite{peb2025informeDic, ani2024actadr8}.
-
-\item \textbf{Ponderación PESTEL.} % TODO: completar con la metodología de la Persona C.
-Cada rubro del flujo se asocia a un ámbito PESTEL y se multiplica por su peso,
-que por defecto es 1.
 
 \item \textbf{Construcción de los flujos por perspectiva.} En la perspectiva
 del proyecto APP ($F$) el flujo neto anual es
@@ -532,7 +524,7 @@ comparan por el VP y el VA del costo fiscal.
 Los peajes son una transferencia de los usuarios al concesionario, y los
 aportes, compensaciones y DR8 son transferencias del Estado al concesionario.
 Para evitar doble conteo, una transferencia no se suma como beneficio y como
-costo en una misma perspectiva en los cálculos de la hoja \texttt{Datos\_Mar\_2} \cite{blank2012ingenieria}.
+costo en una misma perspectiva en las hojas de cálculo de los dos proyectos \cite{blank2012ingenieria}.
 
 
 \end{enumerate}
