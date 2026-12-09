@@ -52,6 +52,7 @@
 \usepackage[style=ieee,backend=biber,sorting=none]{biblatex}
 \addbibresource{referencias.bib}
 \input{biblio-ieee-javeriana}
+\usepackage{fvextra}
 
 % ---------- Autores ----------
 \usepackage{authblk}
@@ -1065,5 +1066,11 @@ podría favorecer a Mar~2.
 \nocite{piraquive2018harberger,dnp2018ambientales,rodriguez2007reestimacion,campos2016tasa}
 
 \printbibliography[title={Referencias}]
+
+\clearpage
+\appendix
+\section*{Anexo: Bitácora de uso de IA}
+\addcontentsline{toc}{section}{Anexo: Bitácora de uso de IA}
+\VerbatimInput[breaklines=true, fontsize=\footnotesize]{bitacora_prompts.txt}
 
 \end{document}
