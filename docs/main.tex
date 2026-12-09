@@ -515,7 +515,7 @@ recaudo se registran en el año de pago, según la matriz de pagos de la
 interventoría (\$202.614.757.747 corrientes a junio de 2026)
 \cite{peb2026informeJul}. Los \$23.423 millones liquidados y aún no pagados
 a esa fecha no entran en el caso base; se analizan como escenario de riesgo
-(Sección~\ref{sec:sensibilidad}-\ref{sec:riesgo}).
+(Sección~\ref{sec:riesgo}).
 El DR8 (\$221.625.032.064 corrientes) se registra en 2024 (UF2--UF6) y 2025
 (UF1) \cite{peb2025informeDic, ani2024actadr8}.
 
@@ -684,20 +684,28 @@ $F$, se prefiere Mar~2, igual que con el VP.
 
 \begin{table}[htbp]
   \centering
-  \caption{Sensibilidad del VP a la TMAR (MM COP de 2025)}
+  \caption{Sensibilidad del VP de $F$ y de $EF$ a la TMAR (MM COP de dic-2025)}
   \label{tab:sens_tmar}
-  \begin{tabular}{rrrr}
+  \small
+  \begin{tabular}{@{}rrrrrrr@{}}
     \toprule
-    $i$ & VP Mar 1 & VP Mar 2 & Diferencia \\
+    & \multicolumn{3}{c}{VP de $F$} & \multicolumn{3}{c}{VP de $EF$} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    $i$ & Mar 1 & Mar 2 & Dif.\textsuperscript{a} & Mar 1 & Mar 2 & Ahorro\textsuperscript{b} \\
     \midrule
-    0\,\%  & 3.348,1 & 3.797,2 & 449,1 \\
-    6\,\%  & 889,8   & 1.225,7 & 335,9 \\
-    9\,\%  & 321,1   & 617,1   & 296,0 \\
-    12\,\% & $-$30,1 & 236,9   & 267,0 \\
-    15\,\% & $-$246,1& $-$0,5  & 245,6 \\
-    20\,\% & $-$432,0& $-$211,6& 220,4 \\
+    0\,\%  & 3.348,1  & 3.797,2  & 449,1 & $-$6.043,4 & $-$7.299,9 & 1.256,5 \\
+    6\,\%  & 889,8    & 1.225,7  & 335,9 & $-$3.140,9 & $-$3.735,0 & 594,1 \\
+    9\,\%  & 321,1    & 617,1    & 296,0 & $-$2.349,1 & $-$2.764,5 & 415,4 \\
+    12\,\% & $-$30,1  & 236,9    & 267,0 & $-$1.793,5 & $-$2.087,3 & 293,8 \\
+    15\,\% & $-$246,1 & $-$0,5   & 245,6 & $-$1.394,4 & $-$1.604,5 & 210,1 \\
+    20\,\% & $-$432,0 & $-$211,6 & 220,4 & $-$949,0   & $-$1.071,7 & 122,7 \\
     \bottomrule
   \end{tabular}
+
+  \smallskip
+  {\footnotesize\raggedright
+  \textsuperscript{a}VP de $F$ de Mar~2 menos el de Mar~1.
+  \textsuperscript{b}Menor costo fiscal de Mar~1 frente a Mar~2.\par}
 \end{table}
 
 Con el propósito de evaluar la solidez de la selección ante variaciones en la tasa de descuento, se realizó un análisis de sensibilidad del valor presente (VP) de ambas alternativas, considerando tasas entre 0~\% y 20~\% y manteniendo constantes los flujos de caja. Este intervalo comprende tanto la TSD vigente del 9~\% \cite{dnp2022res1092} como la tasa del 12~\% aplicable al momento de la adjudicación de los contratos \cite{rodriguez2007reestimacion}.
@@ -706,7 +714,9 @@ Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar 
 
 Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
 
-Por otra parte, el VP de Mar 2 supera al de Mar 1 en todo el intervalo analizado, lo que descarta la existencia de una tasa de Fisher dentro de dicho rango y demuestra que la preferencia por Mar 2 se mantiene independientemente de la TMAR seleccionada dentro de este intervalo. No obstante, su ventaja económica disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:riesgo}.
+En cuanto al VP, los resultados muestran que, desde la perspectiva del proyecto APP ($F$), Mar 2 presenta un mayor VP en todo el rango de TMAR evaluado, por lo que no existe una tasa de Fisher que iguale ambas alternativas en esta perspectiva. Sin embargo, desde la perspectiva del egreso fiscal ($EF$), el orden se invierte: Mar 1 representa un menor costo para el Estado en todo el rango de tasas entre 0~\% y 20~\%. Aunque esta ventaja disminuye a medida que aumenta la TMAR, pasando de 1.256,5 MM a 122,7 MM, la diferencia conserva siempre el mismo signo. Por tanto, dado que la decisión se fundamenta en los resultados de la perspectiva $EF$ (Sección~\ref{sec:evaluacion}), la recomendación de seleccionar Mar 1 se mantiene independientemente de la TMAR escogida dentro del rango evaluado.
+
+En $F$, la ventaja de Mar 2 disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:riesgo}.
 
 
 \subsection{Análisis de riesgo}
