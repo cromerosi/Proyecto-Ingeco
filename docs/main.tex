@@ -710,7 +710,58 @@ probabilidad observada.
 Mar~2 duplica el puntaje de Mar~1. Sus riesgos más altos (orden público,
 recaudo y garantías de ingreso) son justamente los que el contrato asigna a la
 Nación.
-% TODO (Persona C): escenarios de riesgo (fase 2).
+
+\subsubsection{Escenarios de riesgo}
+Los riesgos que se pueden cuantificar se modelaron como escenarios sobre los
+flujos $F$ y $EF$; cada uno cambia una sola variable frente al caso base
+(Tabla~\ref{tab:escenarios}):
+
+\begin{itemize}
+\item \textbf{Tránsito:} crecimiento real del recaudo desde 2027 de 0~\% y
+  4~\% anual, frente al 2~\% del caso base.
+\item \textbf{Sobrecostos:} CAPEX y OPEX $20~\%$ mayores.
+\item \textbf{Compensaciones pendientes (Mar~2):} pago en 2027 de los
+  \$23.423 millones liquidados y no pagados a junio de 2026
+  \cite[tabs.~4-30, 4-31]{peb2026informeJul}, que el caso base no incluye.
+\item \textbf{DR13 (Mar~2):} pago en 2029 de una diferencia de recaudo del año
+  13 estimada en 235,3~MM, porque a julio de 2026 el recaudo acumulado iba en
+  67,6~\% del VPIP13 \cite[tab.~4-29]{peb2026informeJul}. No está liquidada.
+\end{itemize}
+
+\begin{table}[htbp]
+  \centering
+  \caption{VP de los flujos $F$ y $EF$ por escenario (TMAR = 9~\%, MM COP de
+  dic-2025)}
+  \label{tab:escenarios}
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{VP de $F$} & \multicolumn{2}{c}{VP de $EF$} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    Escenario & Mar 1 & Mar 2 & Mar 1 & Mar 2 \\
+    \midrule
+    Base                          & 321,1    & 617,1 & $-2.349,1$ & $-2.764,5$ \\
+    Tránsito sin crecimiento      & 271,5    & 586,6 & $-2.349,1$ & $-2.764,5$ \\
+    Tránsito con $g = 4~\%$       & 378,9    & 652,6 & $-2.349,1$ & $-2.764,5$ \\
+    CAPEX $+20~\%$                & $-43,9$  & 301,6 & $-2.349,1$ & $-2.764,5$ \\
+    OPEX $+20~\%$                 & 90,7     & 436,9 & $-2.349,1$ & $-2.764,5$ \\
+    Compensaciones pendientes     & ---      & 624,7 & ---        & $-2.772,1$ \\
+    DR13                          & ---      & 687,5 & ---        & $-2.834,9$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Solo el sobrecosto de CAPEX vuelve negativo el VP de $F$ de Mar~1: su VP llega
+a cero con un sobrecosto de 17,6~\%, mientras que el de Mar~2 resiste hasta
+39,1~\%. En el modelo, el tránsito y los sobrecostos no cambian el egreso
+fiscal, porque no modifican los aportes; un tránsito menor sí podría activar
+las garantías DR13 y DR18. Las compensaciones pendientes y el DR13 aumentan el
+costo fiscal de Mar~2: con el DR13, supera al de Mar~1 en 485,8~MM, frente a
+415,4~MM en el caso base. En $F$, esos mismos pagos suben el VP de Mar~2,
+porque son ingresos del concesionario. El rezago en el giro de aportes de
+Mar~1 no se modeló, porque no se dispone del detalle anual de lo girado; un
+giro más tardío bajaría tanto su VP en $F$ como su costo fiscal en valor
+presente.
 
 \section{Análisis PESTEL}
 \label{sec:pestel}
