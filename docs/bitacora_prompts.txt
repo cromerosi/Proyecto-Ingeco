@@ -189,3 +189,47 @@ También quité espacios sobrantes en la sección PESTEL (líneas 721-740). En l
 - **Líneas 116 y 270:** la longitud de Mar 1 aparece como 176 km en el texto y "aprox. 180 km" en la tabla.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+
+
+======================================================================
+Deepseek (Carlos): Enlace Excel (9-dic-2026, 9:30 p. m.)
+======================================================================
+
+""Así mismo, el documento de Excel con todos los cálculos y flujos de efectivo se encuentra en el siguiente enlace:
+\url{https://docs.google.com/spreadsheets/d/1g0k7r5J8n6X9x3y4z5y6z7y8z9z0/edit?usp=sharing}"
+
+
+Quiero se aparezca como texto Documento Excel. pero que el hipervinculo redirija al link"
+
+Para que aparezca el texto **"Documento Excel"** con un hipervínculo que redirija al enlace, puedes usar el comando `\href` del paquete `hyperref` en LaTeX. Aquí tienes el código:
+
+```latex
+\href{https://docs.google.com/spreadsheets/d/1g0k7r5J8n6X9x3y4z5y6z7y8z9z0/edit?usp=sharing}{Documento Excel}
+```
+
+Recuerda incluir el paquete en el preámbulo:
+
+```latex
+\usepackage{hyperref}
+```
+
+### Versión completa del párrafo:
+
+```latex
+Así mismo, el \href{https://docs.google.com/spreadsheets/d/1g0k7r5J8n6X9x3y4z5y6z7y8z9z0/edit?usp=sharing}{Documento Excel} con todos los cálculos y flujos de efectivo se encuentra disponible.
+```
+
+### Si quieres que el texto se vea como un enlace (subrayado y color):
+
+Puedes definir un color para los enlaces en el preámbulo:
+
+```latex
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue]{hyperref}
+```
+
+Así, "Documento Excel" aparecerá en azul (o el color que elijas) y subrayado, indicando visualmente que es cliqueable.
+
+### Alternativa con `\url` pero mostrando texto personalizado:
+
+El comando `\url` muestra la URL tal cual, no permite texto personalizado. Para texto personalizado siempre usa `\href{URL}{texto}`.
