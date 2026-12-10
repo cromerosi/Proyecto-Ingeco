@@ -5,7 +5,7 @@
 ### Autopista al Mar 1 vs. Autopista al Mar 2
 
 **Proyecto final · Ingeniería Económica y Análisis del Riesgo**<br>
-Universidad Nacional de Colombia, sede Bogotá
+Universidad Nacional de Colombia - Sede Bogotá
 
 [![Compilar PDF](https://github.com/cromerosi/Proyecto-Ingeco/actions/workflows/compilar.yml/badge.svg?branch=main)](https://github.com/cromerosi/Proyecto-Ingeco/actions/workflows/compilar.yml)
 [![Última versión](https://img.shields.io/github/v/release/cromerosi/Proyecto-Ingeco?label=versi%C3%B3n&color=1f4e79)](https://github.com/cromerosi/Proyecto-Ingeco/releases/latest)
@@ -26,9 +26,9 @@ Universidad Nacional de Colombia, sede Bogotá
 
 | | |
 |:--|:--|
-| **Universidad** | Universidad Nacional de Colombia, sede Bogotá |
+| **Universidad** | Universidad Nacional de Colombia - Sede Bogotá |
 | **Departamento** | Ingeniería de Sistemas e Industrial |
-| **Asignatura** | INGENIERÍA ECONÓMICA Y ANÁLISIS DEL RIESGO (2025986) |
+| **Asignatura** | Ingeniería económica y análisis del riesgo (2025986) |
 | **Docente** | Ing. Henry Armando Percy Guzmán |
 | **Semestre** | 2026-II |
 | **Autores** | S. Franco · J. Foglia · C. Romero |
@@ -36,7 +36,7 @@ Universidad Nacional de Colombia, sede Bogotá
 ---
 
 > [!NOTE]
-> **TL;DR:** comparamos dos autopistas 4G de Antioquia, Mar 1 y Mar 2, para decidir cuál debería financiar el Estado si solo alcanza para una. Descontamos sus flujos de 2015 a 2040 al 9 % real y elegimos según el costo fiscal. Los resultados están en elaboración.
+> **TL;DR:** comparamos dos autopistas 4G de Antioquia, Mar 1 y Mar 2, para decidir cuál debería financiar el Estado si solo alcanza para una. Descontamos sus flujos de 2015 a 2040 al 9 % real. Las dos son viables como proyecto APP, y Mar 2 rinde más (VP de 617,1 MM y TIR de 14,99 %, frente a 321,1 MM y 11,68 % de Mar 1). Pero esa rentabilidad viene sobre todo de los pagos del Estado. Desde el egreso fiscal, **Mar 1 le cuesta al Estado 415,4 MM menos** en valor presente. Además tiene la mitad del puntaje de riesgo y menos exposición en el PESTEL. **Recomendamos la Autopista al Mar 1.**
 
 ## 📌 El proyecto
 
