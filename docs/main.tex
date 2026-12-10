@@ -260,7 +260,6 @@ $\Delta B / \Delta C \ge 1$.
 
 % TODO (nota del grupo): Datos de cada contrato y cosas importantes de
 % los documentos de MAR1 y MAR2
-\newpage
 
 Los proyectos a evaluar son dos carreteras 4G de la ANI, estas están contiguas y conectan zonas similares (Medellín con Urabá y el Caribe). Las estamos evaluando bajo el supuesto de que son mutuamente excluyentes.
 Mar 1 es una carretera compuesta por un corredor, 4 unidades funcionales y con un elemento clave que es el segundo tubo del túnel de Occidente (esta parte de la obra tiene mayor complejidad que carretera abierta, así que se espera un CAPEX más alto). 
@@ -327,17 +326,17 @@ Algunos detalles importantes:
 
 % TODO (nota del grupo): Cómo se construyeron los flujos, los supuestos,
 % mención del anexo de Google Sheets
-La evaluación compara las dos concesiones como alternativas mutuamente
+Comparamos las dos concesiones como alternativas mutuamente
 excluyentes, bajo la premisa de que solo hay recursos públicos para una de
-ellas. Los flujos de efectivo se construyeron con los contratos de concesión,
-ANIscopio y los informes de interventoría, y se descontaron con la TMAR de
-9~\% efectiva anual real \cite{dnp2022res1092}. Los cálculos están en una hoja
+ellas. Construimos los flujos de efectivo con los contratos de concesión,
+ANIscopio y los informes de interventoría, y los descontamos con la TMAR de
+9~\% efectiva anual real \cite{dnp2022res1092}. Hicimos los cálculos en una hoja
 de Google Sheets (Anexo~A): cada proyecto tiene una hoja de datos
 (\texttt{Datos\_Mar\_1} y \texttt{Datos\_Mar\_2}) y una de flujos
-(\texttt{Flujos\_Mar\_1} y \texttt{Flujos\_Mar\_2}), y los indicadores se
-reúnen en \texttt{Indicadores\_Resumen}. Todas las fórmulas toman la TMAR de
-una sola celda, de modo que la sensibilidad se obtiene cambiando ese valor. En
-este documento solo se presentan los resultados; el detalle de cada cálculo
+(\texttt{Flujos\_Mar\_1} y \texttt{Flujos\_Mar\_2}), y reunimos los indicadores
+en \texttt{Indicadores\_Resumen}. Todas las fórmulas toman la TMAR de
+una sola celda, de modo que obtenemos la sensibilidad cambiando ese valor. En
+este documento solo presentamos los resultados; el detalle de cada cálculo
 está en la hoja.
 
 \subsection{Perspectivas de evaluación} 
@@ -347,13 +346,13 @@ peajes son un pago de los usuarios al concesionario; los aportes de la ANI,
 las compensaciones por menor recaudo y la diferencia de recaudo (DR8) son
 pagos del Estado al concesionario; el CAPEX y el OPEX son el consumo real de
 recursos de la economía. Sumar en un mismo flujo transferencias y beneficios
-cuenta dos veces el mismo valor \cite{blank2012ingenieria}. Por eso el
-análisis usa dos perspectivas que nunca se suman entre sí:
+cuenta dos veces el mismo valor \cite{blank2012ingenieria}. Por eso
+usamos dos perspectivas que nunca sumamos entre sí:
 
 \begin{itemize}
 \item \textbf{Proyecto APP ($F$).} Ingresos del concesionario (peajes,
-  aportes, compensaciones y DR8) menos CAPEX y OPEX. Con ella se calculan el
-  VP, el VA, la TIR y la relación B/C, y se verifica si cada concesión es
+  aportes, compensaciones y DR8) menos CAPEX y OPEX. Con ella calculamos el
+  VP, el VA, la TIR y la relación B/C, y verificamos si cada concesión es
   viable por sí misma.
 \item \textbf{Egreso fiscal del Estado ($EF$).} Solo los pagos de la Nación
   (aportes, compensaciones y DR8). Mide el uso del recurso escaso, el
@@ -361,24 +360,24 @@ análisis usa dos perspectivas que nunca se suman entre sí:
 \end{itemize}
 
 Un mismo pago, como un aporte de la ANI, es ingreso en $F$ y costo en $EF$.
-La construcción de cada flujo se detalla en los supuestos.
+Detallamos la construcción de cada flujo en los supuestos.
 
 \subsection{Criterios de decisión}
 
 Cada concesión es viable si, en la perspectiva $F$, su VP y su VA a la TMAR
 son mayores o iguales a cero (ecuaciones \eqref{eq:vp_vf} y \eqref{eq:va}).
-Para elegir entre las dos se usa el VP del egreso fiscal ($EF$): el enunciado
+Para elegir entre las dos usamos el VP del egreso fiscal ($EF$): el enunciado
 pregunta cuál financiar si solo hay recursos para una, y $EF$ mide cuánto le
-cuesta cada una al Estado. Las alternativas se comparan por VP o VA y no por
+cuesta cada una al Estado. Comparamos las alternativas por VP o VA y no por
 la TIR más alta, porque la TIR no considera la escala de la inversión
-\cite{blank2012ingenieria}; cuando hace falta, se calcula la TIR del flujo
-incremental. Además, la TIR de $F$ se interpreta con cuidado: es alta en
+\cite{blank2012ingenieria}; cuando hace falta, calculamos la TIR del flujo
+incremental. Además, interpretamos con cuidado la TIR de $F$: es alta en
 parte porque el Estado financia el proyecto con aportes, compensaciones y DR8.
 
 
 \subsection{Análisis de riesgo y PESTEL}
 
-El riesgo se analiza en tres pasos: la asignación contractual según las
+Analizamos el riesgo en tres pasos: la asignación contractual según las
 matrices de riesgo \cite{ani2015matrices}; los riesgos que ya se
 materializaron, según los documentos de ejecución; y escenarios sobre los
 flujos $F$ y $EF$ para los riesgos que se pueden cuantificar: el crecimiento
@@ -572,7 +571,7 @@ suma por separado.
 % =====================================================================
 \section{Resultados}
 
-Los resultados se calcularon en la hoja de Google Sheets (Anexo~A) con la TMAR
+Calculamos los resultados en la hoja de Google Sheets (Anexo~A) con la TMAR
 de 9~\%, en miles de millones (MM) de pesos de diciembre de 2025.
 
 \subsection{Flujos de Efectivo}
@@ -655,17 +654,17 @@ superan la TMAR, lo que coincide con sus VP positivos. La TIRM
 (ecuación \eqref{eq:tirm}), que reinvierte los flujos a la TMAR, es de
 9,85~\% y 10,80~\%. El flujo $EF$ no tiene TIR, porque todos sus valores son
 egresos. El flujo incremental entre los dos proyectos sí cambia de signo
-varias veces; se analiza en la evaluación de alternativas.
+varias veces; lo analizamos en la evaluación de alternativas.
 
 \subsection{Relación beneficio/costo}
 \label{sec:bc}
 
-La relación B/C se calcula en la perspectiva $F$ con la ecuación
-\eqref{eq:bc}. Como \emph{beneficios} se cuentan los ingresos del proyecto:
-peajes, aportes de la ANI, compensaciones y DR8. Como \emph{costos} se cuentan
+Calculamos la relación B/C en la perspectiva $F$ con la ecuación
+\eqref{eq:bc}. Como \emph{beneficios} contamos los ingresos del proyecto:
+peajes, aportes de la ANI, compensaciones y DR8. Como \emph{costos} contamos
 el CAPEX y el OPEX. Ninguna transferencia entra dos veces: los aportes, las
-compensaciones y el DR8 son beneficio en $F$ y costo en $EF$, pero las dos
-perspectivas no se suman. Por eso esta relación es financiera y no social:
+compensaciones y el DR8 son beneficio en $F$ y costo en $EF$, pero no sumamos las dos
+perspectivas. Por eso esta relación es financiera y no social:
 el 71~\% de los beneficios de Mar~1 y el 89~\% de los de Mar~2 son pagos del
 Estado (Tabla~\ref{tab:bc}).
 
@@ -693,7 +692,7 @@ Estado (Tabla~\ref{tab:bc}).
 Las dos relaciones superan 1, así que las dos concesiones son aceptables en
 $F$. Mar~1 es la de mayor costo, pero su beneficio adicional cubre solo el
 41~\% de su costo adicional ($\Delta B/\Delta C$ menor que 1); por eso, en
-$F$, se prefiere Mar~2, igual que con el VP.
+$F$, preferimos Mar~2, igual que con el VP.
 
 \subsection{Gráficas VP vs i}
 
@@ -855,9 +854,9 @@ Nación se materializó durante casi todo el periodo de operación.
 % (ani2026informeEjecutivoMar1, documento M1-035) y el VPIP generado a 2023.
 
 \subsubsection{Matriz cualitativa}
-Cada riesgo se calificó con una probabilidad ($P$) y un impacto ($I$) de 1 a 4,
+Calificamos cada riesgo con una probabilidad ($P$) y un impacto ($I$) de 1 a 4,
 con base en la evidencia de la Tabla~\ref{tab:materializados}; el puntaje es
-$P \times I$ (Tabla~\ref{tab:pxi}). Es un juicio del grupo, no una
+$P \times I$ (Tabla~\ref{tab:pxi}). Es nuestro juicio, no una
 probabilidad observada.
 
 \begin{table}[htbp]
@@ -892,7 +891,7 @@ recaudo y garantías de ingreso) son justamente los que el contrato asigna a la
 Nación.
 
 \subsubsection{Escenarios de riesgo}
-Los riesgos que se pueden cuantificar se modelaron como escenarios sobre los
+Modelamos los riesgos que se pueden cuantificar como escenarios sobre los
 flujos $F$ y $EF$; cada uno cambia una sola variable frente al caso base
 (Tabla~\ref{tab:escenarios}):
 
@@ -904,7 +903,7 @@ flujos $F$ y $EF$; cada uno cambia una sola variable frente al caso base
   \$23.423 millones liquidados y no pagados a junio de 2026
   \cite[tabs.~4-30, 4-31]{peb2026informeJul}, que el caso base no incluye.
 \item \textbf{DR13 (Mar~2):} pago en 2029 de una diferencia de recaudo del año
-  13 estimada en 235,3~MM, porque a julio de 2026 el recaudo acumulado iba en
+  13 que estimamos en 235,3~MM, porque a julio de 2026 el recaudo acumulado iba en
   67,6~\% del VPIP13 \cite[tab.~4-29]{peb2026informeJul}. No está liquidada.
 \end{itemize}
 
@@ -938,8 +937,8 @@ fiscal, porque no modifican los aportes; un tránsito menor sí podría activar
 las garantías DR13 y DR18. Las compensaciones pendientes y el DR13 aumentan el
 costo fiscal de Mar~2: con el DR13, supera al de Mar~1 en 485,8~MM, frente a
 415,4~MM en el caso base. En $F$, esos mismos pagos suben el VP de Mar~2,
-porque son ingresos del concesionario. El rezago en el giro de aportes de
-Mar~1 no se modeló, porque no se dispone del detalle anual de lo girado; un
+porque son ingresos del concesionario. No modelamos el rezago en el giro de aportes de
+Mar~1, porque no tenemos el detalle anual de lo girado; un
 giro más tardío bajaría tanto su VP en $F$ como su costo fiscal en valor
 presente.
 
@@ -977,7 +976,7 @@ fuente de conflicto: los peajes de Chaparral y Río Grande estuvieron sin cobro
 desde 2018 por un evento eximente y el de Cirilo desde junio de 2021 por
 disturbios \cite[pp.~234, 237]{peb2025informeDic}; los tres se reactivaron en
 julio de 2026 \cite{ani2026visoroetr}. El paro nacional de 2021 también se
-declaró evento eximente \cite{ani2022eer}. En Mar~1 no se documentaron
+declaró evento eximente \cite{ani2022eer}. En Mar~1 no encontramos
 conflictos tarifarios relevantes, y su peaje de Aburrá registró entre 3,6 y
 4,1 millones de pasos al año entre 2023 y 2025 \cite{ani2026aniscopioMar1}.
 
@@ -1034,18 +1033,21 @@ ani2024actadr8, ani2025transaccion}.
 
 En síntesis, Mar~2 está más expuesto en lo político, lo económico, lo social y
 lo legal, y la mayoría de esos riesgos los asume la Nación. Su principal
-fortaleza es la integración del Urabá, un beneficio que no se monetizó en este
+fortaleza es la integración del Urabá, un beneficio que no monetizamos en este
 análisis.
 
 \section{Evaluación de Alternativas}
 \label{sec:evaluacion}
 
-La decisión se toma en dos pasos. Primero se verifica en la perspectiva $F$
-que cada concesión sea viable ($VP \ge 0$ y $B/C \ge 1$). Después se elige
+Tomamos la decisión en dos pasos. Primero verificamos en la perspectiva $F$
+que cada concesión sea viable ($VP \ge 0$ y $B/C \ge 1$). Después elegimos
 entre ellas con el VP del egreso fiscal, porque el enunciado supone que solo
 hay recursos públicos para una y $EF$ mide cuánto cuesta cada una al Estado.
-Las alternativas se comparan por VP y VA, no por la TIR más alta
-\cite{blank2012ingenieria}.
+Comparamos las alternativas por VP y VA, no por la TIR más alta
+\cite{blank2012ingenieria}. Así, $F$ funciona como filtro y $EF$ como criterio
+de elección: descartamos un proyecto que no sea viable en $F$ aunque le
+cueste menos al Estado, y entre los viables preferimos el de menor costo
+fiscal.
 
 \begin{table}[htbp]
   \centering
@@ -1062,6 +1064,7 @@ Las alternativas se comparan por VP y VA, no por la TIR más alta
     $B/C$                    & $F$  & 1,11        & 1,25       & Mar 2 \\
     VP del egreso fiscal     & $EF$ & $-2.349,1$  & $-2.764,5$ & Mar 1 \\
     VA del egreso fiscal     & $EF$ & $-239,1$    & $-281,4$   & Mar 1 \\
+    VP del egreso fiscal por km (MM/km) & $EF$ & $-13,05$ & $-10,88$ & Mar 2 \\
     Riesgo ($P \times I$)    & ---  & 48          & 98         & Mar 1 \\
     PESTEL (exposición)      & ---  & Menor       & Mayor      & Mar 1 \\
     \bottomrule
@@ -1072,22 +1075,36 @@ Las dos concesiones son viables en $F$ a la TMAR de 9~\%. Mar~2 tiene mayor
 VP, y su ventaja se mantiene entre 0~\% y 20~\% (Tabla~\ref{tab:sens_tmar}).
 El flujo incremental (Mar~2 menos Mar~1) cambia de signo seis veces, pero su
 VP es positivo en todo ese rango, así que no tiene una TIR incremental con
-sentido económico y la comparación se hace con el VP. La TIR de $F$ tampoco
+sentido económico y hacemos la comparación con el VP. La TIR de $F$ tampoco
 sirve para elegir: es alta en parte porque el Estado financia los proyectos,
 con el 71~\% de los beneficios de Mar~1 y el 89~\% de los de Mar~2.
 
 En $EF$ el orden se invierte: Mar~1 le cuesta al Estado 415,4~MM menos en
 valor presente, unos 42~MM al año, y es el de menor costo fiscal en todo el
-rango de tasas. Como solo hay recursos para un proyecto, \textbf{se recomienda
+rango de tasas. Como $EF$ solo mide costos y Mar~2 es 74~km más largo, en la
+Tabla~\ref{tab:decision} también reportamos el costo fiscal por kilómetro:
+13,05~MM/km para Mar~1 y 10,88~MM/km para Mar~2. Como solo hay recursos
+para un proyecto, \textbf{recomendamos
 Autopista al Mar~1}. El riesgo y el PESTEL apuntan al mismo lado: Mar~1 tiene
 la mitad del puntaje de riesgo, y los riesgos de Mar~2 que asume la Nación (el
 DR13 y las compensaciones pendientes) aumentarían su costo fiscal.
 
+Por kilómetro Mar~2 sale mejor, pero esta comparación no cambia la
+recomendación por tres razones. Primero, los riesgos
+de Mar~2 que paga el Estado no están en $EF$; el DR13 y las compensaciones
+pendientes subirían su costo, y si esos riesgos suman más de unos 550~MM en
+valor presente, Mar~1 también es más barato por kilómetro. Segundo, un
+kilómetro construido no es un beneficio. Mar~2 tiene poco tráfico: su recaudo
+apenas cubre el OPEX y su riesgo de demanda es uno de los más altos de la
+matriz (Tabla~\ref{tab:pxi}). Medido como costo por vehículo atendido, Mar~1
+probablemente resulta más barato. Tercero, Mar~1 incluye el segundo tubo del
+Túnel de Occidente, así que sus kilómetros son más caros de construir.
+
 La recomendación cambiaría en tres casos: si el criterio fuera la
 rentabilidad del proyecto APP y no el costo fiscal; si la TMAR volviera a
 12~\% o el CAPEX de Mar~1 fuera 17,6~\% mayor, porque Mar~1 dejaría de ser
-viable en $F$; o si se monetizaran los beneficios de integración del Urabá,
-que favorecen a Mar~2 y este análisis no incluye.
+viable en $F$; o si monetizáramos los beneficios de integración del Urabá,
+que favorecen a Mar~2 y que no incluimos en este análisis.
 
 
 \section{Conclusiones}
@@ -1101,7 +1118,7 @@ públicos.
 
 Desde el egreso fiscal, Mar~1 le cuesta al Estado 415,4~MM menos en valor
 presente, tiene la mitad del puntaje de riesgo y está menos expuesto en el
-análisis PESTEL. Por eso se recomienda Autopista al Mar~1.
+análisis PESTEL. Por eso recomendamos Autopista al Mar~1.
 
 La recomendación depende de dos supuestos. El primero es la TSD de 9~\%: con
 la tasa histórica de 12~\%, Mar~1 no sería viable en $F$. El segundo es el
