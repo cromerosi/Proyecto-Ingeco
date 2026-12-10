@@ -88,8 +88,11 @@ efectivo a partir de los contratos de concesión y se descuentan con una
 TMAR de 9~\% efectiva anual real, la Tasa Social de Descuento adoptada
 por el DNP. Se calculan valor presente, valor anual, tasa interna de
 retorno y relación beneficio/costo, y se analiza la posibilidad de
-múltiples TIR. La sensibilidad entre 0~\% y 20~\% y el análisis de riesgo
-muestran una prevalencia de la alternativa Mar 1 al considerar los flujos y VA y TIR de cada alternativa para evaluar la viabilidad de ambas y realizar un filtro inicial, posteriormente se utiliza EF, riesgo y costos para el estado para confirmar la decisión.
+múltiples TIR. Desde la perspectiva del proyecto APP, ambas alternativas son viables y
+Mar~2 presenta un mayor VP y una mayor TIR. Sin embargo, desde la
+perspectiva del egreso fiscal, Mar~1 representa un menor costo para
+el Estado en todo el rango de tasas comprendido entre  el 0~\% y
+el 20~\%, además de presentar un menor riesgo.
 Un análisis PESTEL complementa la evaluación. Se
 concluye que Mar 1
 es la alternativa más conveniente.}
@@ -118,12 +121,11 @@ cual se pretendía fuera ejecutado por la ANI financiado entre el sector
 público y privado. Se buscaba mantener, construir, operar las vías con
 financiamiento privado a cambio de aportes de los peajes \cite{conpes3760}.
 
-% TODO: la longitud de Mar 1 se cita con [8]
-% (contrato de Mar 2): ¿debería citarse también el contrato 014 de 2015?
+
 Algunos de los proyectos de este programa son las Autopistas al Mar 1 y
 2, cuyos contratos son respectivamente el 014 y 018 de 2015
 \cite{ani2015contrato014}, \cite{ani2015contrato018}. Mar 1 se extiende
-180 km y Mar 2 de Cañasgordas a Necoclí, con
+180 km \cite{ani2015contrato014} y Mar 2 de Cañasgordas a Necoclí, con
 254 km \cite{ani2015contrato018}, conectando Medellín y Antioquia con la zona Caribe del
 país.
 
@@ -468,10 +470,10 @@ cifras que el tráfico crecerá en concordancia con la economía,
 por lo que se toma $g$ como un aproximado del crecimiento del PIB nacional.
 
 Para 2026, se proyectó 2,6~\% para \cite{banrep2026ipm}; por lo que tomamos
-un $g = 2\%$ real anual con una sensibilidad de $0.4\%$ para ser "pesimistas".
+un $g = 2\%$ real anual con una sensibilidad entre 0~\% y 4~\%.
 Como el recaudo de peajes de Mar 2 se suspendió, no se puede estimar exactamente la
 validez de este g. Al reactivarse los recaudos en 2026, se contó con el funcionamiento de los 5 peajes
-desde julio hasta septiembre, y este promedio es la proyección para el resto de periodos.
+desde julio hasta septiembre,  y este promedio es la base de la proyección, que desde 2027 crece a la tasa $g$.
 La sensibilidad de g se evalúa en 0 y hasta 4 para ver su efecto en VP y TIR de Mar 2.
 
 \item \textbf{Ingresos y transferencias públicas.}
@@ -501,7 +503,7 @@ multiplican directamente por $F_{2025}$. Como validación, el valor del contrato
 indexado reportado por la ANI dividido entre el valor base
 (\$2.574.127.191.649) reproduce $F_{2025}$ \cite{ani2026aniscopioMar2}.
 
-\item \textbf{Tasa de descuento contractual (TDI).} La TDI de 0,5630~\% e.m.
+\item \textbf{TDI de Mar~2.} La TDI de 0,5630~\% e.m.
 (6,97~\% E.A.) \cite{ani2015contrato018} solo se usa para los cálculos
 contractuales del VPIP; los indicadores se descuentan con la TSD.
 
@@ -556,7 +558,8 @@ están incluidas en la matriz de pagos de compensaciones \cite{peb2026informeJul
 \item \textbf{Componente en dólares.} El 42~\% de los aportes de Mar~2 tiene
 componente en dólares \cite[p.~5]{ani2015contrato018}. En el caso base los
 aportes se modelan en pesos indexados al IPC; el efecto de la tasa de cambio
-se evalúa en el análisis de riesgo (Sección~\ref{sec:riesgo}).
+se evalúa con un puntaje cualitativo en la matriz de riesgo (Tabla~\ref{tab:pxi}) y no se modela como un escenario.
+
 
 \item \textbf{Compensaciones ambientales.} La subcuenta de compensaciones
 ambientales de Mar~2 (16.845 millones de pesos de diciembre de 2012)
@@ -710,9 +713,9 @@ $F$, se prefiere Mar~2, igual que con el VP.
 Podemos ver en la gráfica la curva se cómo evoluciona el valor presente de ambas alternativas en función del interés con la sensibilidad escogida.
 Recordemos que estamos manejando una TMAR (TSD) del 9\%, es importante notar que a la "latitud" de esta línea ambos proyectos siguen siendo viables, por lo que se puede proceder con el análisis.
 Evidenciamos además en donde la curva cruza el eje x la TIR de cada alternativa (aprox 15\% para Mar 2 y un poco menos de 12\% para Mar 1, de acuerdo con los cálculos realizados). 
-El VP de Mar 1 a la TMAR es 321,06757 y para Mar 2 es 617,09425. No se evidencia un cruce y de hecho puede verse que ambas curvas tienen un comportamiento bastante similar.
+El VP de Mar 1 a la TMAR es 321,1~MM y para Mar 2 es 617,1~MM. No se evidencia un cruce y de hecho puede verse que ambas curvas tienen un comportamiento bastante similar.
 Podemos entonces hablar también de un "margen" que tienen de colchón ambas alternativas (TIR-TMAR) donde Mar 2 tiene aprox 6 puntos de margen y Mar 1 tiene 2,6.
-Al no haber punto de intersección entre las 2, podemos asumir que la decisión final no depende de la TMAR escogida ya que para cualquier valor Mar 2 será superior en VP. 
+Al no haber punto de intersección entre las dos curvas, el VP de Mar 2 en la perspectiva $F$ es mayor que el de Mar 1 para cualquier TMAR del rango evaluado. Sin embargo, la elección entre alternativas se hace con el egreso fiscal ($EF$), como se explica en la Sección~\ref{sec:evaluacion}.
 
 \section{Análisis de Sensibilidad y de Riesgo}
 \label{sec:sensibilidad}
@@ -751,7 +754,7 @@ Los resultados presentados en la Tabla~\ref{tab:sens_tmar} permiten identificar 
 
 Al considerar la tasa histórica del 12~\%, Mar 1 obtiene un VP negativo de $-30{,}1$ MM. Esto evidencia que su viabilidad económica, al comparar ambas tasas de referencia, se encuentra condicionada por la reducción de la TSD al 9~\% establecida por el DNP.
 
-En cuanto al VP, los resultados muestran que, desde la perspectiva del proyecto APP ($F$), Mar 2 presenta un mayor VP en todo el rango de TMAR evaluado, por lo que no existe una tasa de Fisher que iguale ambas alternativas en esta perspectiva. Sin embargo, desde la perspectiva del egreso fiscal ($EF$), el orden se invierte: Mar 1 representa un menor costo para el Estado en todo el rango de tasas entre 0~\% y 20~\%. Aunque esta ventaja disminuye a medida que aumenta la TMAR, pasando de 1.256,5 MM a 122,7 MM, la diferencia conserva siempre el mismo signo. Por tanto, dado que la decisión se fundamenta en los resultados de la perspectiva $EF$ (Sección~\ref{sec:evaluacion}), la recomendación de seleccionar Mar 1 se mantiene independientemente de la TMAR escogida dentro del rango evaluado.
+En cuanto al VP, los resultados muestran que, desde la perspectiva del proyecto APP ($F$), Mar 2 presenta un mayor VP en todo el rango de TMAR evaluado, por lo que no existe una tasa de Fisher que iguale ambas alternativas en esta perspectiva. Sin embargo, desde la perspectiva del egreso fiscal ($EF$), el orden se invierte: Mar 1 representa un menor costo para el Estado en todo el rango de tasas entre 0~\% y 20~\%. Aunque esta ventaja disminuye a medida que aumenta la TMAR, pasando de 1.256,5 MM a 122,7 MM, la diferencia conserva siempre el mismo signo. Por tanto, dado que la decisión se fundamenta en los resultados de la perspectiva $EF$ (Sección~\ref{sec:evaluacion}), la recomendación de seleccionar Mar 1 se mantiene mientras Mar 1 siga siendo viable en $F$, es decir, para TMAR inferiores al 11{,}68~\%.
 
 En $F$, la ventaja de Mar 2 disminuye de 449 a 220 MM conforme aumenta la tasa de descuento, lo que sugiere que sus beneficios incrementales se concentran en períodos más alejados del horizonte de evaluación. La validez de estos resultados está sujeta a los supuestos empleados en la estimación de los flujos de caja, cuyo riesgo se examina en la Sección~\ref{sec:riesgo}.
 
