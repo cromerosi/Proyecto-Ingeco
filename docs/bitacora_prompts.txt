@@ -233,3 +233,30 @@ Así, "Documento Excel" aparecerá en azul (o el color que elijas) y subrayado, 
 ### Alternativa con `\url` pero mostrando texto personalizado:
 
 El comando `\url` muestra la URL tal cual, no permite texto personalizado. Para texto personalizado siempre usa `\href{URL}{texto}`.
+
+======================================================================
+Claude Code (Carlos): README y datos del curso (9-dic-2026, 10:55 p. m.)
+======================================================================
+Actualizacion del README.md
+=== PROMPT ===
+
+Actualiza el README.md, haz que se vea bonito, deja este prompt y su respuesta en la bitacora y como comentario en el commit y haz el push.
+Agrega tambien lo siguiente:
+Docente: Ing. Henry Armando Percy Guzmán
+ASIGNATURA: INGENIERÍA ECONÓMICA Y ANÁLISIS DEL RIESGO (2025986)
+Semestre: 2026ii
+
+=== RESPUESTA DE CLAUDE EN LA TERMINAL ===
+
+Actualicé el README.md y dejé este prompt y su respuesta en docs/bitacora_prompts.txt y en el mensaje del commit.
+
+Cambios en el README:
+- Encabezado centrado con íconos, insignias de compilación, versión, LaTeX y semestre, y un botón para descargar el PDF.
+- Nueva tabla "Información académica" con universidad, departamento, asignatura INGENIERÍA ECONÓMICA Y ANÁLISIS DEL RIESGO (2025986), docente Ing. Henry Armando Percy Guzmán, semestre 2026-II y autores.
+- El TL;DR va en un recuadro de nota de GitHub.
+- La metodología quedó en una tabla: perspectiva, qué mide e indicadores.
+- La estructura del repositorio ahora incluye anexos/, figurass/ y la bitácora.
+- Nueva sección "Uso de IA en el proyecto" con enlace a la bitácora. La parte sobre Claude como contribuidor quedó en un desplegable, con los comandos en un bloque de código (antes no se veían como código).
+- No cambié el contenido técnico del proyecto.
+
+Solo entran al commit README.md y docs/bitacora_prompts.txt. Los dos .xlsx sin seguimiento quedaron por fuera.
